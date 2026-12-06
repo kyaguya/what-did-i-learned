@@ -1,6 +1,6 @@
 Berikut versi `README.md` yang sudah dirapikan sintaks Markdown-nya (tabel yang tadinya menyatu sudah diperbaiki, *code block* dan *heading* sudah distandarkan, serta link daftar isi sudah aktif) agar langsung tampil bersih saat di-push ke GitHub:
 
-```markdown
+
 # 🧠 Personal Knowledge Base — Learning & Technical Roadmap
 
 > *A personal knowledge repository for continuous learning, technical experimentation, and project development.*
@@ -84,7 +84,7 @@ Host github-second
     IdentityFile ~/.ssh/id_ed25519_second
     IdentitiesOnly yes
 
-```
+
 
 #### Setup Commands
 
