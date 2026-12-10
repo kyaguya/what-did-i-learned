@@ -1,319 +1,166 @@
-# Roadmap Belajar Mandiri Rekayasa Keamanan Siber
-
-> **Tujuan:** membangun fondasi sistem, jaringan, keamanan siber, dan
-> kemampuan rekayasa secara bertahap; menghubungkan pembelajaran
-> akademik dengan praktik, mini-project, dan proyek kampus.
-
--   **Horizon:** estimasi 8--14 bulan
--   **Waktu belajar:** 2--3 jam per hari, sekitar 15--20 jam per minggu
--   **Rasio awal:** 80% praktik dan 20% teori
--   **Prinsip:** pahami konsep, praktikkan, dokumentasikan, lalu uji
-    kembali
-
-Roadmap ini adalah peta belajar mandiri, bukan jadwal kaku atau
-pengganti kurikulum resmi. Durasi tiap fase dapat berubah mengikuti
-kalender kuliah, PBL, tingkat kesulitan, dan hasil evaluasi.
-
-## 1. Cara membaca roadmap
-
-Setiap fase memiliki lima unsur:
-
-1.  **Cakupan:** topik dan mata kuliah yang berkaitan.
-2.  **Target kemampuan:** hal yang seharusnya bisa dilakukan, bukan
-    sekadar dibaca.
-3.  **Praktik:** lab, latihan, atau mini-project untuk membuktikan
-    pemahaman.
-4.  **Bukti belajar:** catatan, konfigurasi, kode, diagram, atau
-    laporan.
-5.  **Exit criteria:** syarat sebelum berpindah atau memperluas fokus.
-
-Jangan menganggap fase selesai hanya karena durasi telah habis. Gunakan
-bukti praktik dan kemampuan menjelaskan konsep sebagai indikator.
-
-## 2. Peta fase pembelajaran
-
-  ---------------------------------------------------------------------------
-  Fase             Cakupan                       Estimasi Fokus dan sumber
-                   kurikulum                              latihan
-  ---------------- ---------------- --------------------- -------------------
-  **1 --- Fondasi  Administrasi                2--3 bulan Linux terminal
-  Sistem &         Sistem Komputer,                       (OverTheWire:
-  Jaringan**       Jaringan                               Bandit), TCP/IP,
-                   Komputer, Dasar                        routing, switching
-                   Windows,                               (Cisco Networking
-                   Interkoneksi                           Academy), layanan
-                   Jaringan                               dan hardening dasar
-                                                          Windows/Linux
-
-  **2 ---          SOC Essential,              2--3 bulan Analisis log dan
-  Defensive        Pertahanan                             investigasi insiden
-  Security &       Jaringan, Dasar                        (LetsDefend, Blue
-  DevOps**         Web, DevOps,                           Team Labs Online),
-                   DevSecOps,                             firewall, IDS,
-                   Keamanan Basis                         Docker, keamanan
-                   Data                                   CI/CD
-
-  **3 ---          Pengujian                   3--4 bulan OWASP Top 10
-  Offensive        Aplikasi Web,                          (PortSwigger Web
-  Security**       Peretasan Etis,                        Security Academy),
-                   Keamanan                               lab jaringan/sistem
-                   Perangkat                              (TryHackMe, Hack
-                   Bergerak,                              The Box), IAM dan
-                   Keamanan Cloud                         dasar keamanan
-                                                          aplikasi mobile
-
-  **4 ---          Forensik                    2--4 bulan Akuisisi bukti
-  Forensik, IoT &  Digital,                               digital, analisis
-  AI**             Keamanan IoT, AI                       memori/disk,
-                   untuk Keamanan                         keamanan
-                   Siber, Audit &                         firmware/protokol
-                   ISO 27001                              IoT, ML untuk
-                                                          deteksi anomali,
-                                                          NIST, ISO 27001, UU
-                                                          PDP
-  ---------------------------------------------------------------------------
-
-**Catatan durasi:** total rentang fase jika dijumlahkan adalah sekitar
-9--14 bulan. Estimasi 8--14 bulan dapat dipakai sebagai horizon
-perencanaan yang fleksibel, bukan janji penyelesaian. Sisakan ruang
-untuk jeda, pengulangan, dan beban akademik.
-
-## 3. Target dan praktik per fase
-
-### Fase 1 --- Fondasi Sistem & Jaringan
-
-**Target kemampuan** - Menggunakan terminal Linux untuk navigasi,
-manipulasi file, permission, proses, dan layanan dasar. - Menjelaskan
-model TCP/IP, subnetting, DNS, DHCP, routing, switching, dan alur
-paket. - Melakukan konfigurasi jaringan sederhana dan memeriksa
-konektivitas. - Menerapkan hardening dasar pada sistem Windows/Linux di
-lingkungan sendiri.
-
-**Mini-project** - Bangun lab dua atau lebih mesin virtual yang
-terisolasi. - Dokumentasikan skema IP, routing, layanan, aturan
-firewall, dan hasil pengujian konektivitas. - Buat checklist hardening
-dasar dan catat perubahan sebelum/sesudah.
-
-**Bukti belajar** - Diagram jaringan, konfigurasi, perintah
-troubleshooting, dan laporan singkat.
-
-**Exit criteria** - Dapat menjelaskan alur koneksi dari aplikasi ke
-jaringan. - Dapat melakukan troubleshooting dasar dengan pendekatan
-berurutan. - Dapat mengulang konfigurasi lab dari catatan sendiri.
-
-### Fase 2 --- Defensive Security & DevOps
+# TRINITY — Master Learning Roadmap
+
+**Version:** 2.0 · **Planning horizon:** 24 months · **Status:** Living roadmap
+
+> Three tracks, one learning system. This is a flexible exploration and competency-building plan, not a deadline or a promise to master every discipline.
+
+## 1. System overview
+
+| Track | Initial allocation | Main outcome |
+| --- | ---: | --- |
+| Cybersecurity & IT | 60% | Broad IT foundations, security literacy, practical labs, and selected specialization. |
+| General Studies | 20% | Mathematics, logic, English, science, statistics, and critical thinking. |
+| Drawing & Visual Art | 20% | Rebuild visual fundamentals and develop character/illustration skills. |
+
+The allocation is a starting point. Adjust it during weekly reviews based on energy, workload, and current project needs. A missed session does not create debt.
+
+## 2. Twenty-four-month exploration map
+
+| Period | Cybersecurity & IT | General Studies | Drawing & Visual Art | Evidence |
+| --- | --- | --- | --- | --- |
+| Months 1–3 · Foundation reset | Computer fundamentals, Windows/Linux basics, Git, Python basics, networking introduction | Arithmetic, algebra refresh, logic, English technical reading | Line control, ellipses, observation, basic forms | System inventory, Python utilities, subnet exercises, 30-day drawing log |
+| Months 4–6 · IT core engineering | Networking, Linux/Windows administration, programming, algorithms, SQL, web, virtualization, containers | Functions, geometry, discrete math foundations, writing and research literacy | Perspective, 3D construction, composition, value, gesture | Isolated network lab, database-backed app, perspective studies |
+| Months 7–9 · Security foundations | Security principles, threat modeling, authentication/authorization, cryptography concepts, vulnerability management, web/network security | Number theory, modular arithmetic, probability/statistics foundations | Figure proportion, gesture, simplified anatomy, head construction | Threat model, secure configuration review, modular arithmetic notebook, figure studies |
+| Months 10–12 · Defensive and application security | Logs, monitoring, SIEM concepts, incident response, detection rules, secure coding, OWASP, forensic fundamentals | Statistics, technical writing, critical source evaluation | Facial features, expression, hair, clothing, digital workflow | Local monitoring lab, incident report, secure coding exercise, character studies |
+| Months 13–18 · Infrastructure and engineering | Cloud foundations, IAM, directory services, DevSecOps, CI/CD, container security, automation, threat intelligence | Linear algebra and calculus as useful, deeper probability, science/economics as selected | Color, lighting, materials, rendering, visual storytelling | Hardened infrastructure lab, security pipeline, finished illustration studies |
+| Months 19–24 · Specialization and portfolio | Select one or two branches after trying foundations: Blue Team, AppSec, Cloud, DFIR, authorized pentesting, security engineering, or another justified path | Continue mathematics toward cryptography or another STEM direction; strengthen writing and research | Character design, reference sheets, portfolio, optional avatar-production preparation | One or two substantial projects, technical reports, drawing portfolio |
+
+The sequence is intentionally broad at first. Do not attempt every branch at once. Advanced topics such as malware analysis, reverse engineering, exploit development, OT security, and AI/ML security are optional specializations with their own prerequisites.
+
+## 3. Cybersecurity & IT competency landscape
+
+### Core foundations
+
+1. Computer hardware and architecture: CPU, memory, storage, processes, privilege, boot.
+2. Operating systems: Windows, Linux, filesystems, users, permissions, services, logs.
+3. Networking: TCP/IP, Ethernet, addressing, subnetting, routing, DNS, DHCP, HTTP(S), TLS.
+4. Programming: Python, shell scripting, basic C and JavaScript where relevant.
+5. Software engineering: Git, testing, debugging, APIs, databases, secure development.
+6. Infrastructure: virtualization, containers, identity, cloud concepts, backup, monitoring.
+7. Security foundations: confidentiality, integrity, availability, threat modeling, risk, controls, privacy, cryptography concepts.
+
+### Security branches to understand
+
+| Branch | Scope |
+| --- | --- |
+| Blue Team / Security Operations | Monitoring, triage, hardening, investigation, response |
+| SOC / SIEM / Detection Engineering | Event pipelines, correlation, alert quality, detection testing |
+| Network Security | Network controls, segmentation, IDS/IPS, protocol analysis |
+| Endpoint / System Security | OS hardening, endpoint telemetry, configuration, patching |
+| Application Security | Secure design, code review, web/API security, testing |
+| Penetration Testing / Red Team | Authorized assessment, adversary simulation, reporting |
+| Digital Forensics & Incident Response | Evidence acquisition, preservation, analysis, incident handling |
+| Threat Intelligence / Threat Hunting | Research, intelligence analysis, hypothesis-driven hunting |
+| Cloud Security | Cloud identity, networking, workloads, configuration, monitoring |
+| DevSecOps / Product Security | Secure SDLC, CI/CD, supply chain, container and infrastructure security |
+| Identity & Access Management | Authentication, authorization, federation, privileged access |
+| Cryptography Engineering | Correct use of cryptographic primitives, protocols, and key management |
+| Malware Analysis / Reverse Engineering | Static/dynamic analysis, debugging, binary and OS internals |
+| Vulnerability Research | Root-cause analysis, secure remediation, coordinated disclosure |
+| GRC / Security Architecture / Privacy | Governance, risk, compliance, architecture, data protection |
+| Mobile Security | Android/iOS application and platform security |
+| IoT / Embedded / OT Security | Firmware, devices, industrial protocols, safety constraints |
+| AI/ML Security | Security and robustness of ML-enabled systems; optional specialist branch |
 
-**Target kemampuan** - Membaca dan memfilter log sistem/aplikasi. -
-Mengidentifikasi event mencurigakan dan menyusun kronologi sederhana. -
-Menjelaskan fungsi firewall, IDS, SIEM, dan dasar incident response. -
-Menjalankan aplikasi dalam container dan memahami risiko konfigurasi. -
-Memahami titik pemeriksaan keamanan dalam CI/CD.
-
-**Mini-project** - Buat pipeline sederhana: kumpulkan log → parsing →
-simpan → deteksi rule dasar → tampilkan alert. - Jalankan komponen lab
-di Docker bila sesuai kemampuan perangkat. - Tambahkan dokumentasi
-skenario, hasil deteksi, false positive, dan keterbatasan.
-
-**Bukti belajar** - Sampel log sintetis/lab, rule deteksi, diagram alur,
-hasil pengujian, dan laporan insiden.
-
-**Exit criteria** - Dapat menjelaskan mengapa suatu event dianggap
-mencurigakan. - Dapat menelusuri alert kembali ke event sumber. - Dapat
-menerangkan keterbatasan rule dan kemungkinan false positive.
-
-### Fase 3 --- Offensive Security
-
-**Target kemampuan** - Memahami metodologi pengujian keamanan dan ruang
-lingkup izin. - Menguji kerentanan web umum di lab yang memang
-disediakan untuk latihan. - Memahami dasar enumerasi, validasi temuan,
-dan pelaporan. - Memahami prinsip keamanan cloud, IAM, dan aplikasi
-mobile.
-
-**Mini-project** - Pilih satu aplikasi latihan legal seperti lab
-PortSwigger. - Dokumentasikan scope, hipotesis, langkah reproduksi,
-dampak, bukti, dan mitigasi. - Buat laporan temuan yang dapat dipahami
-pengembang.
-
-**Bukti belajar** - Laporan pengujian, bukti lab yang tidak memuat
-rahasia, dan rekomendasi mitigasi.
-
-**Exit criteria** - Dapat membedakan temuan tervalidasi dari dugaan. -
-Dapat menjelaskan dampak dan mitigasi tanpa hanya menyebut nama
-kerentanan. - Seluruh pengujian dilakukan pada sistem sendiri atau
-lingkungan yang secara eksplisit mengizinkan pengujian.
-
-### Fase 4 --- Forensik, IoT & AI
-
-**Target kemampuan** - Memahami prinsip preservasi bukti dan chain of
-custody. - Mengenali artefak dasar pada disk, memori, dan log. -
-Memahami permukaan serangan perangkat IoT dan firmware. - Mengolah
-dataset dan mengevaluasi pendekatan deteksi anomali sederhana. -
-Mengenali kerangka tata kelola seperti NIST dan ISO 27001 serta konteks
-UU PDP.
-
-**Mini-project** - Gunakan dataset forensik atau dataset keamanan yang
-disediakan untuk latihan. - Buat analisis eksploratif dan baseline
-deteksi anomali. - Catat asumsi, kualitas data, metrik evaluasi, false
-positive, dan keterbatasan.
-
-**Bukti belajar** - Notebook/skrip, catatan analisis, hasil evaluasi,
-dan laporan ringkas.
-
-**Exit criteria** - Dapat menjelaskan metode, asumsi, dan keterbatasan
-analisis. - Dapat membedakan indikasi dari kesimpulan yang didukung
-bukti. - Dapat menyampaikan hasil teknis secara bertanggung jawab.
-
-## 4. Jalur matematika dan kriptografi
-
-Matematika dipelajari sebagai fondasi untuk memahami sistem dan
-keamanan, bukan sebagai daftar rumus yang harus dihafal.
-
-  -----------------------------------------------------------------------
-  Materi                  Kegunaan teknis         Praktik yang disarankan
-  ----------------------- ----------------------- -----------------------
-  Matematika diskrit      Logika, himpunan,       Truth table, operasi
-                          relasi, Boolean algebra bit, logika rule
-                                                  deteksi
-
-  Teori bilangan & modulo Fondasi konsep          Eksperimen aritmetika
-                          kriptografi kunci       modulo sederhana
-                          publik                  
-
-  Kalkulus                Perubahan kontinu dan   Fungsi, turunan,
-                          pemodelan               integral melalui
-                                                  visualisasi
-
-  Statistika &            Analisis data dan       Statistik deskriptif,
-  probabilitas            anomali                 distribusi,
-                                                  probabilitas
-
-  Aljabar linear dasar    Representasi data dan   Vektor, matriks,
-                          ML                      operasi dasar
-  -----------------------------------------------------------------------
-
-**Kalkulus dan statistika:** gunakan 3Blue1Brown (*Essence of Calculus*)
-dan Khan Academy sebagai sumber belajar konsep.
-
-**Kriptografi terapan:** prioritaskan pemahaman penggunaan yang benar
-atas TLS, hashing SHA-256, AES, dan RSA melalui dokumentasi serta
-eksperimen aman. Jangan merancang algoritma kriptografi sendiri untuk
-penggunaan nyata. Pahami bahwa hashing bukan enkripsi dan AES/RSA
-memiliki kegunaan yang berbeda.
-
-## 5. Strategi mingguan: kuliah, PBL, dan belajar mandiri
-
-Pola awal dari rencana belajar:
-
-  -----------------------------------------------------------------------
-  Hari                    Fokus                   Panduan
-  ----------------------- ----------------------- -----------------------
-  Senin--Kamis            Belajar mandiri + PBL   Sekitar 2 jam fokus
-                          ringan                  mandiri dan maksimal 1
-                                                  jam untuk mengecek
-                                                  progres/tugas kecil PBL
-
-  Jumat                   Sinkronisasi PBL        2--3 jam untuk
-                                                  koordinasi, integrasi
-                                                  pekerjaan, dan
-                                                  menyelesaikan hambatan;
-                                                  batasi rapat sekitar
-                                                  30--45 menit bila
-                                                  memungkinkan
-
-  Sabtu                   Eksekusi PBL            3--4 jam untuk
-                                                  pekerjaan teknis atau
-                                                  laporan yang
-                                                  membutuhkan fokus
-
-  Minggu                  Istirahat / eksplorasi  Tidak wajib mengejar
-                          bebas                   deadline; CTF santai,
-                                                  merapikan catatan, atau
-                                                  istirahat total
-  -----------------------------------------------------------------------
-
-Sesuaikan pola tersebut dengan jadwal kuliah dan kapasitas aktual. Jika
-minggu sedang padat, pertahankan versi minimum: satu sesi belajar fokus,
-satu sesi PBL yang penting, dan review singkat.
-
-**Prinsip integrasi PBL** - Selaraskan topik belajar mandiri dengan
-kebutuhan PBL bila relevan. - Ambil tanggung jawab teknis yang memang
-ingin dikembangkan. - Tetap komunikasikan pembagian tugas; jangan
-mengasumsikan pekerjaan administratif selalu bisa dialihkan. - Jangan
-memasukkan kode, data, atau sistem pribadi ke proyek kelompok tanpa
-persetujuan tim.
-
-## 6. Sistem praktik dan evaluasi
-
-Untuk setiap topik, gunakan siklus berikut:
-
-1.  **Learn:** pelajari konsep inti dan istilah.
-2.  **Explain:** jelaskan ulang dengan bahasa sendiri.
-3.  **Build:** buat latihan atau mini-project.
-4.  **Break safely:** uji batas dan skenario gagal di lab terisolasi.
-5.  **Fix:** perbaiki dan dokumentasikan.
-6.  **Recall:** ulangi pada hari ke-1, ke-7, dan ke-30.
-7.  **Review:** tentukan apakah perlu pengulangan, pendalaman, atau
-    lanjut.
-
-Gunakan `Spaced-Repetition.md` untuk jadwal pengulangan dan
-`Weekly-Review.md` untuk evaluasi mingguan.
-
-## 7. Proyek, whitepaper, dan portofolio
-
-Proyek bukan folder besar di dalam Second Brain. Setiap proyek memiliki
-ruang kerja/repository tersendiri sesuai tingkat privasi dan kebutuhan
-kolaborasi.
-
-Second Brain berfungsi sebagai **indeks pengetahuan**: - menyimpan
-catatan konsep dan pembelajaran; - menyimpan ringkasan atau tautan ke
-whitepaper; - mencatat status dan dampak proyek; - menghubungkan materi
-belajar dengan implementasi.
-
-Repository proyek terpisah menyimpan kode, issue, konfigurasi,
-pengujian, dokumentasi operasional, dan whitepaper yang sesuai.
-
-**Whitepaper proyek** sebaiknya menjelaskan: - masalah dan konteks; -
-tujuan serta ruang lingkup; - pendekatan dan arsitektur; - metode
-implementasi dan evaluasi; - hasil, keterbatasan, risiko; - dampak atau
-nilai guna yang diharapkan/terukur; - rencana pengembangan.
-
-Untuk proyek privat seperti AKIMIKA, whitepaper dan repository dapat
-tetap privat. Untuk proyek portofolio seperti Mini SOC Lab, repository
-terpisah dapat dipublikasikan jika aman dan tidak memuat rahasia, data
-sensitif, atau konfigurasi berbahaya. Sertakan whitepaper atau ringkasan
-desain di repository proyek tersebut.
-
-**Dampak (impact)** tidak boleh sekadar klaim promosi. Bedakan: -
-*Expected impact:* manfaat yang ditargetkan sebelum evaluasi. -
-*Observed impact:* hasil yang benar-benar diamati dan didukung bukti. -
-*Limitations:* hal yang belum berhasil atau belum diuji.
-
-## 8. Kriteria kemajuan
-
-Nilai kemajuan berdasarkan bukti, bukan jumlah halaman yang dibaca.
-
--   [ ] Saya dapat menjelaskan konsep dengan bahasa sendiri.
--   [ ] Saya dapat mengulang praktik tanpa menyalin langkah.
--   [ ] Saya dapat menyelesaikan latihan/mini-project.
--   [ ] Saya dapat menjelaskan kesalahan dan cara memperbaikinya.
--   [ ] Saya mendokumentasikan hasil dan keterbatasan.
--   [ ] Saya menjadwalkan pengulangan 1--7--30.
--   [ ] Saya menghubungkan materi ini dengan topik atau proyek lain.
-
-## 9. Referensi belajar
-
--   [OverTheWire: Bandit](https://overthewire.org/wargames/bandit/)
--   [Cisco Networking Academy](https://www.netacad.com/)
--   [LetsDefend](https://letsdefend.io/)
--   [Blue Team Labs Online](https://blueteamlabs.online/)
--   [PortSwigger Web Security
-    Academy](https://portswigger.net/web-security)
--   [TryHackMe](https://tryhackme.com/)
--   [Hack The Box](https://www.hackthebox.com/)
--   [3Blue1Brown](https://www.3blue1brown.com/)
--   [Khan Academy](https://www.khanacademy.org/)
-
-------------------------------------------------------------------------
-
-**Prinsip utama:** belajar untuk memahami, praktik untuk membuktikan,
-dokumentasi untuk mengingat, dan evaluasi untuk berkembang.
+This is a landscape map, not a checklist. A learner may work in security without becoming an expert in every branch.
+
+## 4. General Studies curriculum
+
+### Mathematics sequence
+
+1. Arithmetic, fractions, ratios, percentages, powers, roots, logarithms.
+2. Algebra, equations, inequalities, functions, graphs.
+3. Geometry and trigonometry.
+4. Logic, sets, relations, proof, Boolean algebra.
+5. Discrete mathematics and combinatorics.
+6. Probability and statistics.
+7. Number theory: primes, divisibility, GCD, Euclidean algorithm.
+8. Modular arithmetic, congruences, inverses.
+9. Linear algebra and calculus for broader STEM and data work.
+10. Abstract algebra and finite fields where required for advanced cryptography.
+
+Cryptography pathway: arithmetic → algebra → logic/discrete math → number theory → modular arithmetic → probability → abstract algebra/finite fields → cryptographic protocols and implementation concepts. Use established cryptographic libraries in real systems; do not invent production cryptography.
+
+### Other knowledge areas
+
+- English: technical reading, vocabulary, listening, writing, speaking.
+- Indonesian: explanation, argumentation, reports, and clear technical writing.
+- Scientific literacy: scientific method, measurement, uncertainty, and evidence.
+- Physics: mechanics, electricity, waves, and electronics as relevant.
+- Chemistry and biology: foundational scientific literacy.
+- Statistics and critical thinking: sampling, bias, correlation, causation, uncertainty.
+- Economics and personal finance: budgeting, interest, inflation, taxes, and risk.
+- History, civics, law, ethics, communication, and practical life skills.
+
+Prioritize mathematics, English, and research literacy first. Add other subjects according to interest and practical need.
+
+## 5. Drawing & Visual Art curriculum
+
+1. Observation, line confidence, ellipses, and hand-eye coordination.
+2. Basic shapes and 3D forms: boxes, cylinders, spheres, rotation.
+3. Perspective, composition, and spatial reasoning.
+4. Light, shadow, value grouping, and material observation.
+5. Gesture, figure proportions, and simplified anatomy.
+6. Head construction, facial features, expressions, hair, and clothing.
+7. Color theory, digital painting, rendering, and visual hierarchy.
+8. Character design, silhouette, shape language, costume, and reference sheets.
+9. Portfolio development and personal visual direction.
+
+Do not rush into character design before construction and observation have been practised. Preserve dated work so progress can be compared honestly.
+
+## 6. Projects and practical evidence
+
+| Project | Competencies exercised | Evidence |
+| --- | --- | --- |
+| Home IT inventory and network map | Hardware, OS, networking, documentation | Inventory, topology, configuration notes |
+| Python log analyzer | Python, files, parsing, testing | Source code, test cases, sample output |
+| Isolated network and Linux lab | Administration, routing, hardening | Reproducible setup and validation report |
+| Local security monitoring lab | Logs, detection, triage, reporting | Synthetic/lab events, detection rules, incident report |
+| Secure web application | Programming, database, authentication, AppSec | Threat model, tests, remediation notes |
+| Cryptography notebook | Number theory, modular arithmetic, programming | Worked problems and safe library demonstrations |
+| Dashboard and visual communication | Data, statistics, interface design | Dashboard, chart rationale, usability notes |
+| Drawing portfolio | Observation, form, anatomy, design | Dated studies and final reference sheet |
+
+Keep substantial project source code and private specifications in their own repositories. This learning repository should link to public learning artifacts without exposing private project details.
+
+## 7. Weekly rhythm
+
+A possible 12–14-hour week:
+
+- Cybersecurity & IT: approximately 7–8 hours.
+- General Studies: approximately 2–3 hours.
+- Drawing: approximately 2–3 hours.
+- Review and documentation: included in the above or a short weekly session.
+
+Use focused sessions rather than forcing all three tracks every day. Reserve one weekly review to adjust the next week's workload.
+
+## 8. Assessment
+
+Use a 0–4 competency scale:
+
+| Score | Meaning |
+| ---: | --- |
+| 0 | Not attempted |
+| 1 | Recognizes terms but cannot explain or perform |
+| 2 | Performs with substantial guidance |
+| 3 | Performs independently and explains reasoning |
+| 4 | Adapts, troubleshoots, and evaluates trade-offs |
+
+A topic is ready for progression when the required outcomes are demonstrated, usually at level 3. Attach evidence: code, lab notes, solved problems, reports, diagrams, or dated drawings.
+
+Review knowledge using [Spaced Repetition](Spaced-Repetition.md) and [Weekly Review](Weekly-Review.md).
+
+## 9. Resource and safety rules
+
+Use the [Free & Open Resource Catalog](../05-Resources/RESOURCE-CATALOG.md) as a starting index. Free-to-access does not always mean open-source; check the license of software and learning content separately.
+
+All security testing must remain within owned systems or explicitly authorized labs. Isolate vulnerable systems and document scope, cleanup, and limitations.
+
+## 10. Related system documents
+
+- [AI Agent Work Contract](../00-System/TRINITY-AI-Agent-Contract.md)
+- [Competency Dependency Graph](../08-Roadmaps/COMPETENCY-DEPENDENCY-GRAPH.md)
+- [Resource Catalog](../05-Resources/RESOURCE-CATALOG.md)
+- [Second Brain User Guide](Second-Brain-User-Guide.md)
+- [Spaced Repetition](Spaced-Repetition.md)
+- [Weekly Review](Weekly-Review.md)
