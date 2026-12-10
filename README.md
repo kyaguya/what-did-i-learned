@@ -68,6 +68,7 @@ This is a living repository. Roadmaps and resources are reviewed as they are use
 
 <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=kyaguya&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0D1117" alt="GitHub statistics" />
 <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kyaguya&layout=compact&hide_border=true&langs_count=8&theme=tokyonight&bg_color=0D1117" alt="Most used languages" />
+
 *One step at a time. Keep the evidence.*
 
 </div>
