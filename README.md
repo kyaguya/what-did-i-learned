@@ -1,4 +1,4 @@
-# TRINITY — Personal Learning Repository
+# TRINITY | Personal Learning Repository
 
 <div align="center">
 
