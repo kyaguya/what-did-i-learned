@@ -82,7 +82,7 @@ Pilih satu sumber utama. Jangan membuka semua tautan sekaligus.
 |---|---|---|
 | [Cisco Skills for All](https://skillsforall.com/) | Cari materi pengantar jaringan atau jalur Networking Basics untuk pemula | Materi belajar gratis; mungkin memerlukan akun; ketersediaan dapat berubah |
 | [Drawabox](https://drawabox.com/) | Latihan tambahan mengendalikan garis dan membangun bentuk sederhana | Materi inti gratis; ada dukungan berbayar |
-| [Katalog Sumber TRINITY](../../../05-Resources/RESOURCE-CATALOG.md) | Melihat sumber dan memahami perbedaan gratis dengan open-source | Dokumen internal repositori |
+| [Katalog Sumber TRINITY](../../05-Resources/RESOURCE-CATALOG.md) | Melihat sumber dan memahami perbedaan gratis dengan open-source | Dokumen internal repositori |
 
 Jika materi tidak tersedia, meminta pembayaran, atau terlalu teknis, jangan dipaksakan. Gunakan tabel kosakata dan langkah praktik dalam modul ini, lalu catat kendalanya untuk ditinjau.
 
