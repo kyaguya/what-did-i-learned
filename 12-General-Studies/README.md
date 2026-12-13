@@ -1,6 +1,6 @@
 # 12 — Studi Umum
 
-Folder ini membangun fondasi yang mendukung semua bidang teknik dan kehidupan sehari-hari.
+Folder ini membangun fondasi yang mendukung semua bidang teknik dan kehidupan sehari-hari. Untuk latihan bahasa yang lebih terarah, gunakan [13 — Bahasa dan Komunikasi](../13-Language-and-Communication/README.md).
 
 ## Peta isi
 - `Mathematics/` — aritmetika, aljabar, geometri, kalkulus, dan statistik.
