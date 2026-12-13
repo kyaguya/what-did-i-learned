@@ -14,7 +14,7 @@ TRINITY menggabungkan tiga jalur belajar inti dan beberapa bidang rekayasa terap
 |---|---|---|
 | Keamanan Siber & TI | Dasar komputer, sistem operasi, jaringan, keamanan, infrastruktur | Lab aman, analisis, konfigurasi, laporan, dan demonstrasi |
 | Studi Umum | Matematika, logika, sains, statistik, bahasa, literasi riset | Penyelesaian soal, penjelasan, eksperimen, dan argumen |
-| Menggambar & Seni Visual | Observasi, garis, bentuk, perspektif, anatomi, ilustrasi | Sketsa bertanggal, studi, revisi, dan karya |
+| Menggambar & Seni Visual | Observasi, garis, bentuk, perspektif, anatomi, ilustrasi | Sketsa bertanggal, studi, revisi, dan karya |\n| Bahasa & Komunikasi | Bahasa Indonesia, bahasa Inggris, bahasa lain, komunikasi teknis dan profesional | Tulisan, rekaman latihan pribadi, presentasi, dan percakapan |
 | Rekayasa Terapan | Perangkat lunak, AI, elektronika, mekanika, energi, integrasi sistem | Prototipe, simulasi, desain, pengujian, dan dokumentasi |
 
 Bidang rekayasa memperluas penerapan ilmu. TRINITY tetap menjadi sistem pengetahuan; proyek besar dan kode sumbernya disimpan di repositori proyek masing-masing.
@@ -41,7 +41,7 @@ Materi tidak dianggap selesai hanya karena video atau bacaan telah dituntaskan. 
 | [Sistem belajar](07-Learning-System/README.md) | Menggunakan kurikulum, catatan, pengulangan, dan evaluasi |
 | [Peta kompetensi](08-Roadmaps/README.md) | Memahami urutan kemampuan dan hubungan prasyarat |
 | [Modul percontohan](07-Learning-System/Pilot-Modules/README.md) | Melihat contoh satu siklus belajar dari awal sampai evaluasi |
-| [Sistem operasi pribadi](15-Personal-Operating-System/README.md) | Mengelola misi harian, kesehatan, kebugaran, keuangan, dan karier |
+| [Bahasa dan komunikasi](13-Language-and-Communication/README.md) | Melatih bahasa dan komunikasi secara bertahap |\n| [Sistem operasi pribadi](15-Personal-Operating-System/README.md) | Mengelola misi harian, kesehatan, kebugaran, keuangan, dan karier |
 
 ## 4. Prinsip utama
 
