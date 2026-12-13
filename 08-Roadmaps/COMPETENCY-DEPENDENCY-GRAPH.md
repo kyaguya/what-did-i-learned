@@ -1,126 +1,126 @@
-# TRINITY — Competency Dependency Graph
+# TRINITY — Peta Ketergantungan Kompetensi
 
-**Version:** 1.0 · **Status:** Initial model for review
+**Versi:** 1.0 · **Status:** Model awal untuk ditinjau
 
-This graph is a prerequisite guide, not a rigid school timetable. Arrows mean “normally benefits from / requires prior competence in.” They do not mean that every learner must complete every node before starting any practice.
+Peta ini adalah panduan prasyarat, bukan jadwal sekolah yang kaku. Panah berarti “umumnya terbantu oleh / memerlukan kompetensi sebelumnya”. Panah tidak berarti setiap pembelajar harus menyelesaikan semua simpul sebelum mulai berlatih.
 
-## 1. Cybersecurity & IT — foundation graph
+## 1. Keamanan Siber dan TI — peta fondasi
 
 ```mermaid
 flowchart TD
-    A[Computer Fundamentals] --> B[Operating Systems]
-    A --> C[Networking Fundamentals]
-    A --> D[Programming Fundamentals]
-    B --> E[System Administration]
-    C --> F[Network Services and Protocols]
-    D --> G[Algorithms and Data Structures]
-    D --> H[Python Automation]
-    E --> I[System Security]
-    F --> J[Network Security]
-    G --> K[Software and Web Fundamentals]
-    K --> L[Application Security]
-    H --> M[Log Parsing and Automation]
-    I --> N[Blue Team Operations]
+    A[Dasar Komputer] --> B[Sistem Operasi]
+    A --> C[Dasar Jaringan]
+    A --> D[Dasar Pemrograman]
+    B --> E[Administrasi Sistem]
+    C --> F[Layanan dan Protokol Jaringan]
+    D --> G[Algoritma dan Struktur Data]
+    D --> H[Otomasi Python]
+    E --> I[Keamanan Sistem]
+    F --> J[Keamanan Jaringan]
+    G --> K[Dasar Perangkat Lunak dan Web]
+    K --> L[Keamanan Aplikasi]
+    H --> M[Penguraian Log dan Otomasi]
+    I --> N[Operasi Blue Team]
     J --> N
     M --> N
-    L --> O[Secure Software Engineering]
-    E --> P[Virtualization and Containers]
-    P --> Q[Infrastructure and Cloud Foundations]
-    Q --> R[Cloud Security]
+    L --> O[Rekayasa Perangkat Lunak Aman]
+    E --> P[Virtualisasi dan Kontainer]
+    P --> Q[Dasar Infrastruktur dan Cloud]
+    Q --> R[Keamanan Cloud]
     O --> S[DevSecOps]
-    N --> T[Detection Engineering and Incident Response]
+    N --> T[Rekayasa Deteksi dan Respons Insiden]
 ```
 
-### Specialization branches
+### Cabang spesialisasi
 
-| Branch | Recommended foundations | Notes |
+| Cabang | Fondasi yang disarankan | Catatan |
 | --- | --- | --- |
-| Blue Team / SOC | Operating systems, networking, logs, security fundamentals | Build triage and investigation skills using lab telemetry. |
-| Detection Engineering | Blue-team operations, event formats, scripting, basic statistics | Detection quality requires testing and tuning. |
-| DFIR | Operating systems, filesystems, networking, logs, evidence handling | Preserve evidence integrity and document methods. |
-| Application Security | Programming, web, HTTP, databases, authentication | Practice on intentionally vulnerable applications and owned code. |
-| Penetration Testing | Networking, operating systems, scripting, web, security fundamentals | Only within authorized scope. |
-| Cloud Security | Networking, Linux, identity, virtualization, cloud concepts | Learn one cloud platform's fundamentals before comparing providers. |
-| DevSecOps | Software engineering, Git, CI/CD, containers, infrastructure | Integrate security checks into delivery workflows. |
-| Malware Analysis | OS internals, programming, assembly basics, debugging, safe lab operations | Advanced branch; isolate samples and follow safe handling procedures. |
-| Reverse Engineering | C, assembly, computer architecture, debugging | A distinct advanced skill set; not a prerequisite for all security work. |
-| Cryptography Engineering | Discrete math, number theory, probability, programming | Use established cryptographic libraries; do not invent production cryptography. |
-| GRC / Risk | Security principles, business context, writing, risk analysis | Deep programming is not a universal prerequisite. |
-| Threat Intelligence | Networking, security concepts, research, analytical writing | Source evaluation and confidence statements matter. |
-| OT / IoT Security | Networking, embedded systems, electronics, safety engineering | Requires domain-specific safety awareness. |
-| AI/ML Security | Programming, ML fundamentals, software security, threat modeling | Optional specialization, not part of the required core. |
+| Blue Team / SOC | Sistem operasi, jaringan, log, dasar keamanan | Bangun keterampilan triase dan investigasi menggunakan telemetri laboratorium. |
+| Rekayasa Deteksi | Operasi tim defensif, format kejadian, skrip, statistika dasar | Mutu deteksi memerlukan pengujian dan penyetelan. |
+| DFIR | Sistem operasi, sistem berkas, jaringan, log, penanganan bukti | Jaga integritas bukti dan dokumentasikan metode. |
+| Keamanan Aplikasi | Pemrograman, web, HTTP, basis data, autentikasi | Berlatih pada aplikasi yang sengaja dibuat rentan dan kode milik sendiri. |
+| Pengujian Penetrasi | Jaringan, sistem operasi, skrip, web, dasar keamanan | Hanya dalam ruang lingkup yang memiliki izin. |
+| Keamanan Cloud | Jaringan, Linux, identitas, virtualisasi, konsep cloud | Pelajari dasar satu platform cloud sebelum membandingkan penyedia. |
+| DevSecOps | Rekayasa perangkat lunak, Git, CI/CD, kontainer, infrastruktur | Integrasikan pemeriksaan keamanan ke alur pengembangan dan pengiriman. |
+| Analisis Malware | Internal OS, pemrograman, dasar assembly, debugging, operasi laboratorium aman | Cabang tingkat lanjut; isolasi sampel dan ikuti prosedur penanganan aman. |
+| Rekayasa Balik | C, assembly, arsitektur komputer, debugging | Kumpulan keterampilan tingkat lanjut tersendiri; bukan prasyarat semua pekerjaan keamanan. |
+| Rekayasa Kriptografi | Matematika diskrit, teori bilangan, peluang, pemrograman | Gunakan pustaka kriptografi mapan; jangan membuat kriptografi produksi sendiri. |
+| GRC / Risiko | Prinsip keamanan, konteks bisnis, penulisan, analisis risiko | Pemrograman mendalam bukan prasyarat universal. |
+| Intelijen Ancaman | Jaringan, konsep keamanan, riset, penulisan analitis | Evaluasi sumber dan pernyataan tingkat keyakinan sangat penting. |
+| Keamanan OT / IoT | Jaringan, sistem tertanam, elektronika, rekayasa keselamatan | Memerlukan kesadaran keselamatan khusus bidang. |
+| Keamanan AI/ML | Pemrograman, dasar ML, keamanan perangkat lunak, pemodelan ancaman | Spesialisasi opsional, bukan bagian wajib dari fondasi inti. |
 
-## 2. General Studies — mathematics and literacy
+## 2. Studi Umum — matematika dan literasi
 
 ```mermaid
 flowchart TD
-    A[Arithmetic and Number Sense] --> B[Algebra and Functions]
-    B --> C[Logic, Sets, and Relations]
-    B --> D[Geometry and Trigonometry]
-    C --> E[Discrete Mathematics]
-    E --> F[Combinatorics]
-    E --> G[Number Theory]
-    G --> H[Modular Arithmetic]
-    H --> I[Introductory Cryptography]
-    E --> J[Proof and Abstract Reasoning]
-    J --> K[Abstract Algebra]
-    K --> L[Finite Fields]
-    L --> M[Advanced Cryptography Concepts]
-    B --> N[Calculus]
-    B --> O[Probability and Statistics]
-    O --> P[Data Analysis]
-    O --> Q[Risk and Anomaly Reasoning]
-    N --> R[Broader STEM and Optimization]
+    A[Aritmetika dan Kepekaan Bilangan] --> B[Aljabar dan Fungsi]
+    B --> C[Logika, Himpunan, dan Relasi]
+    B --> D[Geometri dan Trigonometri]
+    C --> E[Matematika Diskrit]
+    E --> F[Kombinatorika]
+    E --> G[Teori Bilangan]
+    G --> H[Aritmetika Modular]
+    H --> I[Pengenalan Kriptografi]
+    E --> J[Pembuktian dan Penalaran Abstrak]
+    J --> K[Aljabar Abstrak]
+    K --> L[Medan Hingga]
+    L --> M[Konsep Kriptografi Lanjutan]
+    B --> N[Kalkulus]
+    B --> O[Peluang dan Statistika]
+    O --> P[Analisis Data]
+    O --> Q[Penalaran Risiko dan Anomali]
+    N --> R[STEM dan Optimasi yang Lebih Luas]
 ```
 
-English reading, writing, and research literacy run alongside all tracks. They support documentation, source evaluation, technical reports, and communication; they are not a gate that must be “completed” before technical learning.
+Kemampuan membaca bahasa Inggris, menulis, dan melakukan riset berjalan berdampingan dengan semua jalur. Kemampuan tersebut mendukung dokumentasi, evaluasi sumber, laporan teknis, dan komunikasi; bukan gerbang yang harus “diselesaikan” sebelum belajar bidang teknis.
 
-## 3. Drawing & Visual Art
+## 3. Menggambar dan Seni Visual
 
 ```mermaid
 flowchart TD
-    A[Observation and Visual Comparison] --> B[Line and Ellipse Control]
-    B --> C[2D Shapes]
-    C --> D[3D Form Construction]
-    D --> E[Perspective and Spatial Reasoning]
-    A --> F[Proportion and Measurement]
-    D --> G[Light and Value]
-    F --> H[Gesture and Figure Proportions]
-    H --> I[Simplified Anatomy]
-    F --> J[Head Construction]
-    J --> K[Facial Features and Expression]
-    I --> L[Character Construction]
+    A[Observasi dan Perbandingan Visual] --> B[Kontrol Garis dan Elips]
+    B --> C[Bentuk 2D]
+    C --> D[Konstruksi Bentuk 3D]
+    D --> E[Perspektif dan Pemahaman Ruang]
+    A --> F[Proporsi dan Pengukuran]
+    D --> G[Cahaya dan Nilai Gelap-Terang]
+    F --> H[Gesture dan Proporsi Figur]
+    H --> I[Anatomi Sederhana]
+    F --> J[Konstruksi Kepala]
+    J --> K[Fitur Wajah dan Ekspresi]
+    I --> L[Konstruksi Karakter]
     K --> L
-    E --> M[Environment and Composition]
-    G --> N[Rendering and Color]
-    L --> O[Character Design and Reference Sheets]
+    E --> M[Lingkungan dan Komposisi]
+    G --> N[Rendering dan Warna]
+    L --> O[Desain Karakter dan Lembar Referensi]
     N --> O
 ```
 
-## 4. Cross-track projects
+## 4. Proyek lintas jalur
 
-| Project | Cyber/IT skills | General-study skills | Visual skills |
+| Proyek | Keterampilan siber/TI | Keterampilan studi umum | Keterampilan visual |
 | --- | --- | --- | --- |
-| Network monitoring dashboard | Networking, Python, logs, visualization | Statistics, data interpretation, technical writing | Layout, hierarchy, chart readability |
-| Security incident report | Event analysis, evidence handling | English/Indonesian writing, logic, source evaluation | Diagrams and clear visual communication |
-| Cryptography learning notebook | Python, safe library use | Discrete math, number theory, modular arithmetic | Clear diagrams and explanatory figures |
-| Character reference sheet | File/version management and asset workflow | Proportion, measurement, structured critique | Anatomy, expression, costume, consistency |
+| Dasbor pemantauan jaringan | Jaringan, Python, log, visualisasi | Statistika, interpretasi data, penulisan teknis | Tata letak, hierarki, keterbacaan grafik |
+| Laporan insiden keamanan | Analisis kejadian, penanganan bukti | Penulisan Inggris/Indonesia, logika, evaluasi sumber | Diagram dan komunikasi visual yang jelas |
+| Buku catatan belajar kriptografi | Python, penggunaan pustaka aman | Matematika diskrit, teori bilangan, aritmetika modular | Diagram dan ilustrasi penjelas |
+| Lembar referensi karakter | Pengelolaan berkas/versi dan alur aset | Proporsi, pengukuran, kritik terstruktur | Anatomi, ekspresi, kostum, konsistensi |
 
-## 5. Competency gate
+## 5. Gerbang kompetensi
 
-Use a 0–4 rubric for each competency:
-- **0:** not attempted;
-- **1:** recognizes terms but cannot explain or perform;
-- **2:** performs with substantial guidance;
-- **3:** performs independently and explains reasoning;
-- **4:** adapts, troubleshoots, and evaluates trade-offs.
+Gunakan rubrik 0–4 untuk setiap kompetensi:
+- **0:** belum dicoba;
+- **1:** mengenali istilah tetapi belum dapat menjelaskan atau melakukan;
+- **2:** dapat melakukan dengan banyak arahan;
+- **3:** dapat melakukan secara mandiri dan menjelaskan alasan;
+- **4:** dapat menyesuaikan, memecahkan masalah, dan mengevaluasi kompromi.
 
-A prerequisite is considered sufficiently established for the next module at level 3, unless the module explicitly defines a different gate. Keep evidence links in the learning log.
+Sebuah prasyarat dianggap cukup kuat untuk modul berikutnya pada tingkat 3, kecuali modul tersebut secara eksplisit menentukan gerbang lain. Simpan tautan bukti di catatan belajar.
 
-## 6. Graph maintenance rules
+## 6. Aturan pemeliharaan peta
 
-- Add an edge only when a prerequisite relationship is defensible.
-- Mark edges as required, recommended, or helpful in the module metadata if the distinction matters.
-- Do not create a single giant linear path across unrelated specialties.
-- Permit parallel study when the learner has the necessary foundations.
-- Revisit the graph after practical projects reveal missing or unnecessary prerequisites.
+- Tambahkan hubungan hanya jika hubungan prasyaratnya dapat dipertanggungjawabkan.
+- Tandai hubungan sebagai wajib, disarankan, atau membantu dalam metadata modul jika perbedaannya penting.
+- Jangan membuat satu jalur linear raksasa untuk spesialisasi yang tidak saling berkaitan.
+- Izinkan pembelajaran paralel jika pembelajar memiliki fondasi yang diperlukan.
+- Tinjau ulang peta setelah proyek praktik menunjukkan prasyarat yang hilang atau tidak diperlukan.
