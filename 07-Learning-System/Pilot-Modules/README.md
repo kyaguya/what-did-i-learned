@@ -1,59 +1,55 @@
-# TRINITY Pilot Modules
+# Modul Percontohan TRINITY
 
-**Status:** Owner review required  
-**Purpose:** Demonstrate the complete learning loop before scaling the curriculum.
+**Status:** Menunggu tinjauan pemilik  
+**Tujuan:** Memperlihatkan cara kerja siklus belajar sebelum sistem diperluas ke seluruh bidang.
 
-This folder contains a small, usable pilot—not a new master roadmap and not a claim that the whole TRINITY system is finished.
+## Pilot 01 — Jaringan Rumah: Pahami, Gambar, Jelaskan
 
-## Pilot 01 — Home Network: Understand, Map, Explain
+[ Buka modul percontohan ](PILOT-01-Home-Network-Inventory.md)
 
-[Open the pilot module](PILOT-01-Home-Network-Inventory.md)
+Modul pemula selama dua minggu. Kamu akan memahami gambaran dasar jaringan rumah, mengamati perangkat yang terhubung dengan izin, menggambar peta jaringan sederhana, dan menulis laporan observasi yang aman untuk privasi.
 
-A beginner-friendly, two-week module that turns everyday experience with Wi-Fi and home devices into a small IT-support-style portfolio artifact.
+### Apa yang diuji?
 
-### What this pilot tests
+| Komponen sistem | Penerapan |
+|---|---|
+| Kurikulum | Tujuan, prasyarat, urutan, dan hasil yang jelas |
+| Penjelasan pemula | Analogi sehari-hari sebelum istilah teknis |
+| Sumber gratis | Memilih satu sumber utama, bukan membuka semuanya |
+| Fokus belajar | Mulai lima menit, satu tugas terlihat, sesi pendek |
+| Studi umum | Menghitung, mengelompokkan, dan menjelaskan |
+| Keamanan Siber & TI | Konsep jaringan rumah dan observasi aman |
+| Menggambar | Peta jaringan, garis, tata letak, dan legenda |
+| Arah penghasilan | Laporan sederhana bergaya dukungan TI sebagai calon bukti portofolio |
+| Kesehatan dan disiplin | Ritme misi, istirahat, dan pemulihan tanpa hukuman |
+| Penilaian | Demonstrasi, penjelasan, rubrik, dan bukti |
+| Kesiapan Mika | Langkah, masukan, keluaran, pertanyaan tinjauan, dan batas kewenangan tertulis |
 
-| System component | How it appears in the pilot |
-| --- | --- |
-| Curriculum | Clear outcomes, prerequisites, scope, and a small sequence |
-| Beginner-friendly teaching | Everyday analogies first; technical vocabulary introduced gradually |
-| Free resources | Uses resources already listed in the TRINITY catalog |
-| ADHD-aware execution | Five-minute start, one visible task, short sessions, restart without penalty |
-| General Studies | Simple counting, grouping, and structured explanation |
-| Cybersecurity & IT | Home-network concepts and safe observation |
-| Drawing & Visual Art | Hand-drawn network map and visual clarity |
-| Income direction | A sanitized support-style report that may later support a portfolio |
-| Health and discipline | Optional light movement, recovery, and non-punitive mission rhythm |
-| Assessment | Demonstration, explanation, rubric, and retained evidence |
-| Mika-readiness | Explicit inputs, steps, outputs, review questions, and boundaries |
+## Cara menjalankan
 
-## How to run it
+1. Baca gambaran modul satu kali.
+2. Pilih dua atau tiga sesi pendek selama dua minggu.
+3. Perkiraan beban total sekitar 3–4 jam.
+4. Kerjakan bagian inti saja; tugas tambahan bersifat opsional.
+5. Simpan bukti secara lokal dan hapus semua informasi jaringan atau pribadi sebelum publikasi.
+6. Isi evaluasi akhir dengan jujur.
 
-1. Read the module overview once. Do not try to memorize it.
-2. Choose two or three short sessions across the next two weeks. The suggested workload is approximately 3–4 hours total, excluding optional movement.
-3. Complete only the core tasks. Stretch tasks are optional.
-4. Keep evidence locally. Do not publish home-network identifiers, passwords, public IP addresses, or screenshots containing personal details.
-5. Complete the assessment honestly. A low score is diagnostic information, not failure.
-6. Fill in the review at the end and decide whether the module is usable, too difficult, too easy, or too long.
+## Pertanyaan tinjauan pemilik
 
-## Pilot acceptance questions for the Owner
+- Apakah pemula dapat memahami instruksi tanpa harus meminta AI menerjemahkan setiap bagian?
+- Apakah istilah teknis diperkenalkan dengan kecepatan yang tepat?
+- Apakah beban realistis di tengah kuliah dan seleksi?
+- Apakah menggambar menjadi bagian belajar yang sungguh-sungguh?
+- Apakah hasilnya berguna tanpa membocorkan informasi pribadi?
+- Apakah penilaian menguji pemahaman, bukan sekadar menonton materi?
+- Dapatkah Mika membimbing langkah-langkah ini tanpa mengambil alih kendali?
 
-- Can a beginner understand what to do without asking an AI to translate every instruction?
-- Is the technical language introduced at the right pace?
-- Does the module fit around college and selection responsibilities?
-- Does drawing feel like a real learning track rather than decoration?
-- Is the evidence useful without exposing private information?
-- Does the assessment test understanding rather than video completion?
-- Could Mika guide the process using the written steps without taking control away from the Owner?
+## Batasan
 
-## Boundaries
+- Modul ini tidak mengubah roadmap utama, katalog sumber, atau kontrak agen.
+- Modul belum dijalankan dan tidak membuktikan kompetensi pemilik.
+- Modul tidak menjanjikan pekerjaan atau penghasilan.
+- Tidak memerlukan layanan berbayar, API, perangkat baru, atau publikasi data pribadi.
+- Tidak memberi izin untuk memindai jaringan atau mengubah konfigurasi router.
 
-- This pilot does not change the master roadmap, resource catalog, or agent contract.
-- It does not imply that the learner has completed the module.
-- It does not promise employment or income.
-- It does not require paid services, API usage, new hardware, or public exposure.
-- It does not authorize network scanning or router configuration changes.
-
-## Review outcome
-
-After Owner review, mark each item as **KEEP**, **REVISE**, or **REMOVE** in the review notes. Do not expand to a second pilot until this one is accepted or its lessons are recorded.
+**Status saat ini: BELUM DIJALANKAN — CONTOH UNTUK DITINJAU.**
