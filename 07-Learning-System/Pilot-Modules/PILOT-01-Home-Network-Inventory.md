@@ -1,351 +1,336 @@
-# PILOT-01 — Home Network: Understand, Map, Explain
+# PILOT-01 — Jaringan Rumah: Pahami, Gambar, Jelaskan
 
-**Track:** Cybersecurity & IT + General Studies + Drawing & Visual Art  
-**Level:** Beginner / re-entry  
-**Duration:** 2 weeks  
-**Estimated effort:** 3–4 hours total, split into short sessions  
-**Cost:** Rp0; no new hardware, subscription, or API required  
-**Status:** Example module for Owner review — not yet completed by the learner
+**Jalur:** Keamanan Siber & TI + Studi Umum + Menggambar & Seni Visual  
+**Tingkat:** Pemula / mengaktifkan kembali kemampuan  
+**Durasi:** 2 minggu  
+**Perkiraan waktu:** 3–4 jam total, dibagi menjadi sesi pendek  
+**Biaya:** Rp0; tidak perlu perangkat, langganan, atau API baru  
+**Status:** Contoh untuk ditinjau pemilik — belum dikerjakan oleh peserta
 
-> Mission: Understand the basic parts of a home network, draw a clear map of how devices connect, and explain the result in plain language.
+> **Misi:** Pahami bagian dasar jaringan rumah, gambar hubungan antarperangkat, lalu jelaskan hasilnya dengan bahasa sendiri.
 
 ---
 
-## 1. Why this module exists
+## 1. Mengapa modul ini dibuat?
 
-Most people use Wi-Fi every day without knowing what happens between a phone, a router, and the internet. This module uses something familiar to build technical confidence.
+Kita menggunakan Wi-Fi setiap hari, tetapi sering tidak tahu apa yang terjadi antara ponsel, router, dan internet. Modul ini memakai hal yang dekat dengan kehidupan sehari-hari untuk membangun pemahaman teknis.
 
-The goal is not to become a network engineer in two weeks. The goal is to produce one small piece of evidence that shows you can observe, understand, explain, and document a system.
+Target dua minggu ini bukan menjadikanmu teknisi jaringan profesional. Targetnya adalah menghasilkan bukti kecil bahwa kamu mampu mengamati, memahami, menjelaskan, dan mendokumentasikan sebuah sistem.
 
-This module tests whether TRINITY can combine:
-- technical learning without drowning the learner in jargon;
-- simple mathematics and structured reasoning;
-- drawing as a core skill;
-- a practical artifact that could later support an entry-level IT-support portfolio;
-- a manageable routine that respects limited time, money, and energy.
+Modul ini menguji apakah TRINITY dapat menggabungkan:
+- materi teknis tanpa menenggelamkan pemula dalam istilah;
+- matematika sederhana dan penalaran;
+- menggambar sebagai kemampuan inti;
+- hasil praktik yang berpotensi menjadi contoh portofolio dukungan TI;
+- ritme belajar yang menghargai keterbatasan waktu, biaya, dan energi.
 
-## 2. Mission outcomes
+## 2. Hasil belajar
 
-By the end, the learner should be able to:
+Setelah modul selesai, kamu diharapkan mampu:
 
-1. Explain in everyday language what a home network is.
-2. Identify the roles of a router, connected device, Wi-Fi, and internet service.
-3. Distinguish a local network (inside the home) from the wider internet.
-4. Draw a simple network map with a legend and clear connections.
-5. Write a short, privacy-safe observation report.
-6. Explain one limitation: what the map shows and what it does not prove.
+1. Menjelaskan dengan bahasa sehari-hari apa itu jaringan rumah.
+2. Mengenali peran router, perangkat pengguna, Wi-Fi, dan layanan internet.
+3. Membedakan jaringan lokal (di dalam rumah) dengan internet yang lebih luas.
+4. Menggambar peta jaringan sederhana dengan legenda dan hubungan yang jelas.
+5. Menulis laporan pengamatan singkat yang menjaga privasi.
+6. Menjelaskan batas peta: apa yang terlihat dan apa yang belum dapat dibuktikan.
 
-### What counts as success
+**Ukuran keberhasilan:** orang lain yang juga pemula dapat memahami gambar dan penjelasanmu. Kamu juga jujur mencatat bagian yang belum dipahami.
 
-A successful first attempt is not a perfect diagram or a memorized definition. It is a diagram and explanation that another beginner can follow, plus an honest note about anything still unclear.
+## 3. Prasyarat dan alat
 
-## 3. Prerequisites and equipment
+### Yang diperlukan
+- Ponsel atau komputer yang terhubung ke jaringan rumah.
+- Kertas dan pensil, atau aplikasi menggambar yang sudah tersedia.
+- Waktu sekitar 25–40 menit per sesi.
+- Izin dari pemilik atau penanggung jawab jaringan sebelum mengamati pengaturannya.
 
-### Required
+### Yang tidak diperlukan
+- Membeli router, switch, kursus, atau buku.
+- Memasang Wireshark, Kali Linux, atau alat pemindaian jaringan.
+- Mengubah konfigurasi router.
+- Memahami subnetting, terminal, atau istilah keamanan siber.
 
-- A phone or computer connected to a home network.
-- Paper and pencil, or a drawing application already available.
-- Approximately 25–40 minutes for each learning session.
-- Permission from the person responsible for the home network before inspecting its setup.
+### Keselamatan dan privasi
+- Amati hanya jaringan milik sendiri atau jaringan yang penggunaannya sudah diizinkan.
+- Jangan menebak, menguji, atau membagikan kata sandi Wi-Fi.
+- Jangan memublikasikan nama Wi-Fi (SSID), kata sandi, IP publik, alamat MAC, alamat rumah, halaman admin router, atau tangkapan layar yang belum disamarkan.
+- Jangan memindai perangkat atau jaringan milik orang lain.
+- Jika tidak yakin suatu pengamatan diizinkan, berhenti dan minta izin.
+- Simpan peta lengkap secara pribadi. Untuk portofolio, gunakan label umum seperti Router A dan Perangkat 1.
 
-### Not required
+## 4. Kosakata — bahasa sederhana terlebih dahulu
 
-- Buying a router, switch, course, or book.
-- Installing Wireshark, Kali Linux, or network-scanning tools.
-- Changing router settings.
-- Knowing subnetting, command-line tools, or cybersecurity terminology.
+| Istilah | Penjelasan sederhana | Analogi |
+|---|---|---|
+| Jaringan (network) | Perangkat yang saling terhubung agar dapat berkomunikasi | Sekumpulan tempat yang dihubungkan jalan |
+| Perangkat pengguna (client) | Ponsel, laptop, TV, atau perangkat yang memakai jaringan | Rumah atau tujuan |
+| Router | Perangkat yang membantu mengarahkan lalu lintas data antarjaringan | Persimpangan lalu lintas |
+| Wi-Fi | Cara nirkabel untuk menghubungkan perangkat ke jaringan lokal | Jalan tanpa kabel menuju router |
+| Jaringan lokal (LAN) | Perangkat dan hubungan dalam satu lingkungan lokal | Jalan di dalam satu lingkungan |
+| Internet | Jaringan sangat besar yang menghubungkan banyak jaringan | Dunia di luar lingkungan |
+| Penyedia internet (ISP) | Perusahaan yang menyediakan koneksi internet | Pihak yang menyediakan jalan keluar |
+| Peta jaringan | Gambar yang menunjukkan perangkat dan hubungan koneksinya | Peta jalan sederhana |
 
-### Safety and privacy
+Analogi hanya alat bantu awal, bukan definisi teknis yang sempurna. Coba jelaskan juga bagian mana dari analogi tersebut yang tidak sepenuhnya tepat.
 
-- Observe only a network you own or are explicitly allowed to inspect.
-- Do not guess, test, or share Wi-Fi passwords.
-- Do not publish SSIDs, passwords, public IP addresses, MAC addresses, exact home addresses, router admin pages, or unredacted screenshots.
-- Do not scan other people's devices or networks.
-- If you are unsure whether an observation is allowed, stop and ask the network owner.
-- Keep the detailed map private. A portfolio copy must use generic labels such as Router A and Device 1.
+## 5. Sumber belajar gratis
 
-## 4. Vocabulary — plain language first
+Pilih satu sumber utama. Jangan membuka semua tautan sekaligus.
 
-| Term | Beginner explanation | Simple analogy |
-| --- | --- | --- |
-| Network | Devices connected so they can communicate | A group of places connected by roads |
-| Device / client | A phone, laptop, TV, or other device using the network | A house or destination |
-| Router | A device that helps direct traffic between your home network and other networks | A traffic junction |
-| Wi-Fi | A wireless way for a device to connect to a local network | A wireless road from a device to the router |
-| Local network / LAN | The devices and connections inside one local environment | Roads within a neighborhood |
-| Internet | A very large network of networks | The wider world beyond the neighborhood |
-| Internet service provider / ISP | The company that provides the home's internet connection | The road connection supplied from outside |
-| Network map | A drawing showing devices and how they connect | A simple road map |
+| Sumber | Kegunaan | Catatan akses |
+|---|---|---|
+| [Cisco Skills for All](https://skillsforall.com/) | Cari materi pengantar jaringan atau jalur Networking Basics untuk pemula | Materi belajar gratis; mungkin memerlukan akun; ketersediaan dapat berubah |
+| [Drawabox](https://drawabox.com/) | Latihan tambahan mengendalikan garis dan membangun bentuk sederhana | Materi inti gratis; ada dukungan berbayar |
+| [Katalog Sumber TRINITY](../../../05-Resources/RESOURCE-CATALOG.md) | Melihat sumber dan memahami perbedaan gratis dengan open-source | Dokumen internal repositori |
 
-These analogies are starting points, not exact technical definitions. The learner should be able to explain where each analogy stops being accurate.
+Jika materi tidak tersedia, meminta pembayaran, atau terlalu teknis, jangan dipaksakan. Gunakan tabel kosakata dan langkah praktik dalam modul ini, lalu catat kendalanya untuk ditinjau.
 
-## 5. Learning resources — free starting points
+## 6. Rencana dua minggu
 
-Use one primary resource at a time. Do not open every link at once.
+Jadwal ini saran, bukan aturan kaku. Sesuaikan dengan kuliah, seleksi, tugas, tidur, dan pemulihan. Jika satu sesi terlewat, lanjutkan dari langkah yang belum selesai. Tidak ada utang belajar.
 
-| Resource | Use in this module | Access note |
-| --- | --- | --- |
-| [Cisco Skills for All](https://skillsforall.com/) | Choose an introductory networking lesson or the beginner Networking Basics learning path available in the catalog | Free learning; account may be required; course availability can change |
-| [Drawabox](https://drawabox.com/) | Optional practice for confident lines and simple forms before drawing the network map | Core lessons are free; optional paid support |
-| [TRINITY Resource Catalog](../../05-Resources/RESOURCE-CATALOG.md) | Find the above resources and understand free vs open-source labels | Internal repository reference |
+### Minggu 1 — Memahami dan mengamati
 
-**Resource rule:** If a course is unavailable, requires payment, or is too technical, do not force it. Use the vocabulary table and practical observation steps in this module, then record the resource issue for review. Do not replace it with a random link without checking.
+#### Sesi 1: Pahami gambaran besarnya (25–35 menit)
 
-## 6. Two-week execution plan
+**Mulai (5 menit)**
+- Buka modul ini.
+- Tulis satu pertanyaan: "Saat aku membuka situs dari ponsel, perangkat atau layanan apa yang membantu ponsel mencapai situs itu?"
+- Jangan buru-buru mencari jawaban lengkap.
 
-The plan is a suggested sequence, not a rigid calendar. Fit sessions around college, selection preparation, assignments, sleep, and recovery. If a session is missed, continue from the next unfinished step; there is no catch-up debt.
+**Belajar (10–15 menit)**
+- Baca tabel kosakata.
+- Gunakan satu bagian pengantar dari Cisco Skills for All jika materinya mudah diakses dan dipahami.
+- Tulis satu kalimat dengan bahasamu sendiri untuk menjelaskan router, Wi-Fi, dan internet.
 
-### Week 1 — Understand and observe
+**Periksa pemahaman (5–10 menit)**
+- Jelaskan perbedaan Wi-Fi dan internet tanpa membaca tabel.
+- Jika belum jelas, tandai istilah yang membingungkan. Jangan menyalin definisi yang lebih panjang.
 
-#### Session 1: Understand the story (25–35 minutes)
+**Bukti:** tiga penjelasan singkat dan satu pertanyaan yang masih terbuka.
 
-**Start (5 minutes)**
-- Open this module.
-- Write one question: "When I open a website on my phone, what devices or services help the phone reach it?"
-- Do not search for the full answer yet.
+#### Sesi 2: Amati jaringan rumah (25–35 menit)
 
-**Learn (10–15 minutes)**
-- Read the vocabulary table.
-- Use one introductory section from Cisco Skills for All if it is clear and accessible.
-- Write a one-sentence explanation for router, Wi-Fi, and internet in your own words.
+**Sebelum mengamati**
+- Pastikan sudah mendapat izin.
+- Catat jenis perangkat saja, misalnya satu ponsel, satu laptop, satu TV pintar. Jangan mencatat nomor seri atau identitas perangkat.
 
-**Check (5–10 minutes)**
-- Explain the difference between Wi-Fi and the internet without reading the table.
-- If the explanation is unclear, mark the confusing word. Do not copy a longer definition.
+**Amati**
+- Kenali router atau titik akses Wi-Fi jika terlihat.
+- Amati jenis perangkat yang terhubung secara nirkabel dan yang memakai kabel, jika ada.
+- Jika modem dan router berada dalam satu perangkat, catat sebagai perangkat gabungan. Jangan menebak bagian dalamnya.
 
-**Evidence**
-- Three short explanations and one remaining question.
+**Pikirkan**
+- Hitung jenis perangkat yang diamati.
+- Kelompokkan koneksi menjadi nirkabel dan kabel.
+- Pisahkan hal yang benar-benar terlihat dari hal yang hanya kamu duga.
 
-#### Session 2: Observe the home setup (25–35 minutes)
+**Bukti:** daftar jenis perangkat yang disimpan pribadi, satu pengamatan, dan satu hal yang belum pasti.
 
-**Before observing**
-- Confirm permission from the network owner.
-- List device categories only: for example, one phone, one laptop, one smart TV. Do not record serial numbers or identifiers.
+### Minggu 2 — Menggambar, menjelaskan, dan mengevaluasi
 
-**Observe**
-- Identify the router or Wi-Fi access point if visible.
-- Identify which device categories connect wirelessly and which, if any, use a cable.
-- If the modem and router are combined in one box, record it as one combined device. Do not guess internal details.
+#### Sesi 3: Gambar peta jaringan (30–40 menit)
 
-**Reason**
-- Count the device categories.
-- Group them into wireless and wired connections.
-- Write down what you directly observed and what you only assume.
+Gunakan kertas dan pensil terlebih dahulu. Menggambar digital boleh, tetapi tidak wajib.
 
-**Evidence**
-- A private rough list of device categories.
-- At least one observation and one uncertainty.
+**Elemen minimum**
+- Satu simbol internet/ISP atau label koneksi dari luar.
+- Satu router atau modem-router gabungan.
+- Dua atau lebih label perangkat umum jika memang ada.
+- Garis hubungan yang menunjukkan jenis koneksi hanya jika diketahui.
+- Legenda kecil yang menjelaskan simbol dan jenis garis.
 
-### Week 2 — Draw, explain, and evaluate
+**Langkah menggambar**
+1. Gambar router sebagai bentuk utama.
+2. Letakkan perangkat yang terhubung di sekelilingnya.
+3. Hubungkan perangkat dengan router.
+4. Gunakan garis utuh untuk kabel dan garis putus-putus untuk Wi-Fi hanya jika sesuai pengamatan.
+5. Tambahkan legenda dan judul.
+6. Periksa apakah pemula lain dapat memahami peta dalam 30 detik.
 
-#### Session 3: Draw the network map (30–40 minutes)
+Jangan mengejar gambar yang indah. Tujuannya melatih pengamatan, kejelasan garis, penataan ruang, dan komunikasi visual.
 
-Use paper and pencil first. Digital drawing is optional.
+**Bukti:** satu gambar kasar bertanggal dan satu versi yang diperbaiki.
 
-**Minimum map elements**
-- One internet/ISP cloud or outside-connection label.
-- One router or combined modem-router.
-- Two or more generic device labels if present.
-- Lines showing the connection type only when known.
-- A small legend explaining symbols and line styles.
+#### Sesi 4: Tulis dan jelaskan (30–40 menit)
 
-**Drawing steps**
-1. Draw the router as a clear central shape.
-2. Place connected devices around it.
-3. Draw a line from each device to the router.
-4. Use a solid line for a cable and a dashed line for Wi-Fi, only if that matches what you observed.
-5. Add a legend and a title.
-6. Review whether another beginner can follow the map in 30 seconds.
+Buat laporan satu halaman memakai templat di bawah.
 
-Do not worry about artistic polish. The purpose is to practise observation, line clarity, spatial arrangement, and visual communication.
+Lalu jelaskan selama 60–90 detik, secara lisan atau tertulis:
+- Apa saja yang terhubung?
+- Apa peran router dalam peta sederhana ini?
+- Koneksi mana yang memakai Wi-Fi atau kabel?
+- Informasi apa yang belum diketahui?
+- Apa yang akan diperiksa terlebih dahulu jika satu perangkat tidak bisa terhubung?
 
-**Evidence**
-- One dated rough map.
-- One improved version after checking clarity.
+Jangan mendiagnosis gangguan nyata tanpa bukti. Jawaban "aku belum tahu" adalah jawaban teknis yang sah.
 
-#### Session 4: Write and explain (30–40 minutes)
+**Bukti:** laporan aman untuk privasi, penjelasan dengan bahasa sendiri, dan daftar pertanyaan tersisa.
 
-Create a one-page report using the template below.
+## 7. Hasil mini-project — Peta Jaringan Rumah dan Catatan Dukungan
 
-Then give a 60–90 second explanation, aloud or in writing:
-- What is connected?
-- What does the router do in this simplified map?
-- Which connections are wireless or wired?
-- What information is unknown?
-- What would you check next if a device could not connect?
+Hasil akhir terdiri dari:
 
-Do not diagnose a real fault unless you have evidence. "I don't know yet" is an acceptable technical answer.
+1. **Peta jaringan:** hanya menggunakan label umum.
+2. **Catatan pengamatan:** hal yang benar-benar terlihat.
+3. **Penjelasan sederhana:** 100–200 kata.
+4. **Alur berpikir pemecahan masalah:** tiga pertanyaan awal yang aman, bukan pengujian invasif.
+5. **Batas pengamatan:** hal yang tidak diperiksa atau belum dapat dibuktikan.
 
-**Evidence**
-- One privacy-safe report.
-- One plain-language explanation.
-- One list of remaining questions.
+### Templat laporan
 
-## 7. Mini-project deliverable — Home Network Map & Support Note
+#### Laporan Pengamatan Jaringan Rumah
 
-The final artifact contains:
+- **Tanggal:**
+- **Ruang lingkup:** Jaringan sendiri / jaringan yang diamati dengan izin
+- **Tujuan:** Latihan belajar pemula
+- **Jenis perangkat yang diamati:**
+- **Jenis koneksi:** Nirkabel / Kabel / Belum diketahui
+- **Nama berkas peta jaringan:**
+- **Hal yang sekarang kupahami:**
+- **Hal yang belum jelas:**
+- **Batas pengamatan:**
+- **Pemeriksaan privasi selesai:** Ya / Tidak
 
-1. **Network map:** generic labels only.
-2. **Observation note:** what was directly seen.
-3. **Plain-language explanation:** 100–200 words.
-4. **Troubleshooting thought process:** three safe first questions, not invasive tests.
-5. **Limitations:** what was not inspected or verified.
+#### Tiga pertanyaan awal yang aman saat koneksi bermasalah
 
-### Report template
+1. Apakah perangkat terhubung ke jaringan Wi-Fi yang dimaksud?
+2. Apakah masalah terjadi pada satu perangkat atau beberapa perangkat?
+3. Apakah router menampilkan peringatan koneksi yang jelas, tanpa mengubah pengaturannya?
 
-Copy and fill this section:
+Pertanyaan ini hanya langkah pengamatan awal, bukan prosedur pemecahan masalah yang lengkap.
 
-#### Home Network Observation Report
+## 8. Latihan menggambar — bagian inti modul
 
-- **Date:**
-- **Scope:** My own network / network inspected with explicit permission
-- **Purpose:** Beginner learning exercise
-- **Device categories observed:**
-- **Connection types observed:** Wireless / Wired / Unknown
-- **Network map file:**
-- **What I understand now:**
-- **What remains unclear:**
-- **Limitations:**
-- **Privacy review completed:** Yes / No
+Selesaikan dua sesi menggambar singkat, masing-masing 10–15 menit:
 
-#### Three safe first questions for a connectivity problem
+- **Gambar A:** latihan garis lurus, kotak sederhana, dan lingkaran di kertas.
+- **Gambar B:** gambar ulang peta jaringan dengan jarak, label, dan legenda yang lebih jelas.
 
-1. Is the device connected to the intended Wi-Fi network?
-2. Does the problem affect one device or several devices?
-3. Is the router showing an obvious connection warning, without changing its settings?
+Simpan kedua versi. Gambar pertama menjadi titik awal; gambar kedua menunjukkan proses revisi. Jangan menilai kemajuan hanya dari keindahan. Nilai apakah gambar kedua lebih mudah dipahami.
 
-These are observation questions, not a complete troubleshooting procedure.
+Sumber tambahan: [Drawabox](https://drawabox.com/). Tidak perlu menamatkan seluruh rangkaian pelajarannya dalam pilot ini.
 
-## 8. Drawing practice — part of the module, not decoration
+## 9. Protokol fokus dan energi
 
-Complete two short drawing sessions, 10–15 minutes each:
+Bagian ini dirancang untuk mengurangi hambatan saat memulai. Ini bukan diagnosis atau pengganti penanganan kesehatan.
 
-- **Drawing A:** practise straight lines, simple boxes, and circles on paper.
-- **Drawing B:** redraw the network map with cleaner spacing, labels, and a legend.
+### Mulai lima menit
 
-Keep both versions. The first drawing is a baseline; the second shows revision. Do not judge progress by beauty alone. Judge whether the second diagram communicates more clearly.
+Jika sulit memulai:
+1. Buka berkas ini.
+2. Pasang pengatur waktu lima menit.
+3. Baca satu istilah atau tulis satu label.
+4. Setelah lima menit, pilih lanjut atau berhenti.
 
-Optional resource: [Drawabox](https://drawabox.com/). Do not attempt to finish an entire lesson sequence during this pilot.
+Memulai adalah target minimum yang sah pada hari berenergi rendah.
 
-## 9. Focus and energy protocol
+### Metode sesi pendek
 
-This module is designed to reduce the effort required to begin. It is not a diagnosis or treatment plan.
+- Belajar 20–25 menit.
+- Istirahat 5 menit.
+- Tampilkan hanya tugas yang sedang dikerjakan.
+- Berhenti setelah sesi yang direncanakan. Jangan menambah beban untuk membayar sesi yang terlewat.
 
-### Five-minute start
+### Kondisi energi
 
-When starting feels difficult:
-1. Open this file.
-2. Set a five-minute timer.
-3. Read one vocabulary item or write one label.
-4. After five minutes, choose to continue or stop.
+| Kondisi | Misi |
+|---|---|
+| Hijau — energi cukup | Selesaikan satu sesi; sesi pendek kedua opsional jika waktu memungkinkan |
+| Kuning — energi biasa | Kerjakan langkah terkecil yang berguna selama 10–20 menit |
+| Merah — energi rendah | Mulai lima menit atau istirahat; tidak ada hukuman dan tidak ada utang |
 
-Starting is a valid minimum on a low-energy day.
+Jika lelah atau lemas berlangsung terus-menerus, memburuk, atau mengganggu aktivitas sehari-hari, hentikan sementara rencana latihan dan cari saran kesehatan yang sesuai. Jangan menjadikan olahraga sebagai hukuman.
 
-### Short-session method
+## 10. Disiplin sipil — format misi
 
-- Work for 20–25 minutes.
-- Take a 5-minute break.
-- Keep only the current task visible.
-- Stop after the planned session; do not add extra work to compensate for a missed day.
+Gunakan ritme operasional yang tenang:
 
-### Energy states
+1. **Briefing:** Apa satu tujuan hari ini?
+2. **Persiapan:** Buka hanya sumber dan alat yang diperlukan.
+3. **Pelaksanaan:** Kerjakan tugas terkecil yang sudah didefinisikan.
+4. **SITREP:** Catat apa yang terjadi, apa yang diketahui, dan apa yang menghambat.
+5. **AAR (evaluasi setelah kegiatan):** Apa yang berhasil? Apa yang membingungkan? Apa yang perlu diubah?
+6. **Pemulihan:** Tutup sesi dan kembali ke kehidupan sehari-hari.
 
-| State | Mission |
-| --- | --- |
-| Green — enough energy | Complete one planned session; optional second short session only if time allows |
-| Yellow — ordinary energy | Complete the smallest useful step, around 10–20 minutes |
-| Red — low energy | Five-minute start or rest; record no failure and create no debt |
+Tidak ada penghinaan, hukuman, olahraga paksa, pengurangan waktu tidur, atau kewajiban mengejar sesi yang tertinggal. Istirahat dan keselamatan adalah bagian dari kesiapan.
 
-If tiredness or weakness is persistent, worsening, or interfering with daily life, pause the training plan and seek appropriate health advice. Do not use exercise as punishment.
+## 11. Hubungan dengan penghasilan dan karier
 
-## 10. Civilian discipline — mission format
+Mini-project ini melatih perilaku awal dukungan TI:
+- mengamati sebelum mengubah pengaturan;
+- memisahkan fakta dan asumsi;
+- mendokumentasikan sistem dengan jelas;
+- menjelaskan konsep teknis dalam bahasa biasa;
+- menjaga privasi pengguna.
 
-Use a calm operational rhythm:
+Laporan yang sudah disamarkan dapat menjadi satu contoh kecil portofolio setelah ditinjau. Namun, hasil ini **belum membuktikan kesiapan kerja**, kompetensi teknisi jaringan profesional, atau jaminan memperoleh penghasilan. Portofolio yang lebih kuat membutuhkan beberapa kasus pemecahan masalah, latihan lab yang aman, masukan, dan bukti kemampuan mandiri.
 
-1. **Brief:** What is today's one objective?
-2. **Prepare:** Open only the resource and tool needed.
-3. **Execute:** Complete the smallest defined task.
-4. **SITREP:** Record what happened, what is known, and what is blocked.
-5. **AAR (After-Action Review):** What worked? What was confusing? What changes next time?
-6. **Recover:** Close the session and return to normal life.
+Tidak perlu membeli apa pun. Jangan mengeluarkan uang untuk sertifikat, API, atau perangkat demi modul ini.
 
-No humiliation, punishment, forced exercise, sleep restriction, or "make-up debt". Rest and safety are part of readiness.
+## 12. Penilaian — tunjukkan pemahaman, bukan sekadar konsumsi materi
 
-## 11. Connection to income and career
+Beri nilai 0–4 untuk setiap kompetensi.
 
-This mini-project practises early IT-support behaviours:
-- observing before changing settings;
-- separating facts from assumptions;
-- documenting a system clearly;
-- explaining technical ideas in ordinary language;
-- protecting user privacy.
+| Kompetensi | Bukti | Nilai |
+|---|---|---|
+| Menjelaskan jaringan, router, Wi-Fi, dan internet dengan bahasa sendiri | Penjelasan 60–90 detik | |
+| Membedakan fakta pengamatan dan asumsi | Catatan pengamatan | |
+| Menggambar peta jaringan yang mudah dibaca | Gambar bertanggal dan revisi | |
+| Menyebutkan pertanyaan awal yang aman saat koneksi bermasalah | Catatan dukungan | |
+| Mengenali batas pengamatan dan risiko privasi | Daftar pemeriksaan | |
 
-The sanitized report may become one small portfolio sample after review. It does **not** prove job readiness, professional networking competence, or guaranteed earning potential. A stronger portfolio later needs repeatable troubleshooting cases, safe lab work, feedback, and evidence of independent performance.
+### Rubrik 0–4
 
-No purchase is required. Do not spend money on certificates, API access, or equipment for this module.
+| Nilai | Arti |
+|---:|---|
+| 0 | Belum dicoba |
+| 1 | Mengenali istilah, tetapi belum bisa menjelaskan atau mempraktikkan |
+| 2 | Dapat menyelesaikan dengan banyak panduan |
+| 3 | Dapat menyelesaikan sendiri dan menjelaskan alasannya |
+| 4 | Dapat menyesuaikan metode, mengenali kasus khusus, dan menilai pilihan |
 
-## 12. Assessment — demonstrate, do not just consume
+Nilai 2 adalah bukti belajar yang berguna untuk percobaan pertama. Targetkan nilai 3 sebelum menyatakan kompetensi inti sudah dapat dilakukan secara mandiri. Nilai 4 tidak wajib untuk modul pemula ini.
 
-Score each item from 0 to 4 using the rubric below.
+## 13. Latihan mengingat kembali
 
-| Competency | Evidence | Score |
-| --- | --- | --- |
-| Explain network, router, Wi-Fi, and internet in plain language | 60–90 second explanation | |
-| Distinguish observed facts from assumptions | Observation note | |
-| Draw a readable network map | Dated map and revision | |
-| Describe safe first questions for a connection issue | Support note | |
-| Identify limitations and privacy risks | Limitations/privacy checklist | |
+Jawab tanpa membuka modul:
 
-### 0–4 rubric
+1. Apakah Wi-Fi sama dengan internet? Jelaskan.
+2. Apa peran router dalam gambaran sederhana ini?
+3. Apa perbedaan fakta pengamatan dan asumsi?
+4. Mengapa peta untuk portofolio publik harus memakai label umum?
+5. Sebutkan satu hal yang tidak dapat dibuktikan oleh peta ini.
 
-| Score | Meaning |
-| ---: | --- |
-| 0 | Not attempted |
-| 1 | Recognizes terms but cannot explain or perform yet |
-| 2 | Completes with substantial guidance |
-| 3 | Completes independently and explains the reasoning |
-| 4 | Adapts the method, notices edge cases, and evaluates trade-offs |
+Jadwal pengulangan yang disarankan: setelah sesi, sekitar 1 hari, 7 hari, dan 30 hari. Jika jawaban salah, pelajari kembali konsep itu saja lalu coba lagi.
 
-**Progression guidance:** A score of 2 is useful evidence of learning in a first attempt. Aim for 3 before treating the core competency as independently demonstrated. A score of 4 is not required for this beginner module.
+## 14. Evaluasi akhir
 
-## 13. Retrieval practice
+Catat hasil berikut:
 
-Without opening the module, answer:
+- **Sesi yang dicoba:**
+- **Waktu yang benar-benar digunakan:**
+- **Tautan atau nama berkas hasil:**
+- **Konsep yang paling dikuasai:**
+- **Konsep yang paling membingungkan:**
+- **Perbandingan hasil gambar:**
+- **Kesesuaian beban:** Terlalu ringan / Pas / Terlalu berat
+- **Kesesuaian sumber:** Jelas / Terlalu teknis / Tidak dapat diakses / Berbayar
+- **Hal yang sekarang dapat kujelaskan atau lakukan tanpa bantuan:**
+- **Hal yang masih membutuhkan panduan:**
+- **Langkah berikutnya:** Ulangi / Revisi / Lanjut / Jeda
 
-1. Is Wi-Fi the same thing as the internet? Explain.
-2. What role does a router play in this simplified picture?
-3. What is the difference between an observation and an assumption?
-4. Why should a public portfolio map use generic labels?
-5. Name one thing this map cannot prove.
+### Gerbang tinjauan pemilik
 
-Suggested review points: after the session, approximately 1 day, 7 days, and 30 days. If an answer is wrong, revisit only that concept and try again.
+Jangan tandai pilot ini diterima sebelum pemilik meninjau:
+- kejelasan bahasa dan tingkat kesulitan;
+- ketepatan perkiraan waktu;
+- beban bersama kuliah dan persiapan seleksi;
+- integrasi latihan menggambar;
+- kegunaan hubungan dengan portofolio/penghasilan;
+- kemudahan akses sumber;
+- keselamatan dan privasi;
+- kemampuan Mika membimbing tanpa mengambil alih kendali.
 
-## 14. Completion review
-
-At the end, record:
-
-- **Sessions attempted:**
-- **Time actually used:**
-- **Artifact links or local filenames:**
-- **Strongest concept:**
-- **Most confusing concept:**
-- **Drawing comparison:**
-- **Energy and workload fit:** Too light / About right / Too heavy
-- **Resource fit:** Clear / Too technical / Inaccessible / Paid barrier
-- **What I can now explain or do without help:**
-- **What still needs guidance:**
-- **Next action:** Repeat / Revise / Progress / Pause
-
-### Owner review gate
-
-Do not mark this pilot as accepted until the Owner reviews:
-- clarity and reading level;
-- time estimate;
-- workload alongside college and selection preparation;
-- drawing integration;
-- usefulness of the income/portfolio connection;
-- resource accessibility;
-- safety and privacy instructions;
-- whether Mika could guide the workflow without controlling it.
-
-**Current state: NOT RUN — EXAMPLE FOR REVIEW.**
+**Status saat ini: BELUM DIJALANKAN — CONTOH UNTUK DITINJAU.**
