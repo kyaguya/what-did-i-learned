@@ -1,74 +1,71 @@
-# TRINITY | Personal Learning Repository
+# TRINITY — Sistem Belajar dan Rekayasa Pribadi
 
-<div align="center">
+> Belajar dengan memahami, berlatih dengan aman, membangun sesuatu yang nyata, lalu menyimpan bukti kemampuan.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0B1020,45:164E63,100:7C3AED&text=TRINITY&fontColor=E2E8F0&fontSize=58&fontAlignY=38&desc=Learn%20%E2%80%A2%20Understand%20%E2%80%A2%20Build&descAlignY=60&animation=twinkling" width="100%" alt="TRINITY cyan and violet banner" />
+TRINITY adalah sistem pengetahuan dan pembelajaran jangka panjang. Repositori ini bukan tempat mengumpulkan tautan atau menonton materi sebanyak-banyaknya. Tujuannya adalah membangun kompetensi yang dapat dijelaskan, dipraktikkan, diuji, dan dikembangkan.
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Three+tracks%2C+one+learning+system;Cybersecurity+%26+IT;General+Studies+%26+Mathematics;Drawing+%26+Visual+Art" alt="TRINITY learning tracks" />
+Bahasa utama dokumentasi adalah **Bahasa Indonesia**. Istilah teknis bahasa Inggris tetap digunakan ketika memang menjadi istilah baku, lalu dijelaskan dengan bahasa sederhana saat pertama kali muncul.
 
-</div>
+## 1. Ruang lingkup
 
-> A long-term, practice-first learning system. This repository records what I study, test, build, and understand—not just what I watch or read.
+TRINITY menggabungkan tiga jalur belajar inti dan beberapa bidang rekayasa terapan:
 
-TRINITY brings three learning tracks into one system. The roadmap is a flexible map, not a deadline or a promise to master every subject.
+| Jalur | Cakupan | Bukti kemampuan |
+|---|---|---|
+| Keamanan Siber & TI | Dasar komputer, sistem operasi, jaringan, keamanan, infrastruktur | Lab aman, analisis, konfigurasi, laporan, dan demonstrasi |
+| Studi Umum | Matematika, logika, sains, statistik, bahasa, literasi riset | Penyelesaian soal, penjelasan, eksperimen, dan argumen |
+| Menggambar & Seni Visual | Observasi, garis, bentuk, perspektif, anatomi, ilustrasi | Sketsa bertanggal, studi, revisi, dan karya |
+| Rekayasa Terapan | Perangkat lunak, AI, elektronika, mekanika, energi, integrasi sistem | Prototipe, simulasi, desain, pengujian, dan dokumentasi |
 
-## The three tracks
+Bidang rekayasa memperluas penerapan ilmu. TRINITY tetap menjadi sistem pengetahuan; proyek besar dan kode sumbernya disimpan di repositori proyek masing-masing.
 
-| Track | Scope | What counts as evidence |
-| --- | --- | --- |
-| **01 · Cybersecurity & IT** | Computer science, systems, networking, software, security foundations, and selected specializations. | Working labs, code, configuration, analysis, threat models, and technical reports. |
-| **02 · General Studies** | Mathematics, logic, English, science, statistics, research literacy, and critical thinking. | Solved problems, explanations, experiments, summaries, and written arguments. |
-| **03 · Drawing & Visual Art** | Observation, line, form, perspective, value, gesture, anatomy, and character design. | Dated sketches, studies, iterations, and finished visual work. |
+## 2. Siklus belajar
 
-## Learning loop
+**Pahami → Pelajari → Latih → Rancang → Bangun → Uji → Evaluasi → Dokumentasikan → Ulangi**
 
-**Learn → Understand → Practise → Build → Evaluate → Document → Repeat**
+Materi tidak dianggap selesai hanya karena video atau bacaan telah dituntaskan. Setiap modul sebaiknya memiliki:
+- tujuan belajar yang dapat diamati;
+- prasyarat dan kosakata;
+- penjelasan sederhana sebelum uraian teknis;
+- sumber gratis yang aksesnya diperiksa;
+- latihan bertahap dan mini-project;
+- rubrik penilaian dan bukti hasil;
+- kesalahan, pertanyaan terbuka, serta jadwal pengulangan.
 
-A topic is not complete because a video ended. Each module should define:
-- learning objectives and prerequisites;
-- core concepts in my own words;
-- trustworthy resources and access conditions;
-- exercises and a practical task;
-- assessment criteria and evidence;
-- mistakes, open questions, and review dates.
+## 3. Mulai dari sini
 
-## Start here
+| Dokumen | Kegunaan |
+|---|---|
+| [Visi dan aturan sistem](00-System/README.md) | Memahami tujuan, prinsip, disiplin, keselamatan, dan aturan penggunaan AI |
+| [Katalog sumber belajar](05-Resources/README.md) | Memilih sumber gratis dan memahami status akses/lisensinya |
+| [Sistem belajar](07-Learning-System/README.md) | Menggunakan kurikulum, catatan, pengulangan, dan evaluasi |
+| [Peta kompetensi](08-Roadmaps/README.md) | Memahami urutan kemampuan dan hubungan prasyarat |
+| [Modul percontohan](07-Learning-System/Pilot-Modules/README.md) | Melihat contoh satu siklus belajar dari awal sampai evaluasi |
+| [Sistem operasi pribadi](15-Personal-Operating-System/README.md) | Mengelola misi harian, kesehatan, kebugaran, keuangan, dan karier |
 
-| Document | Purpose |
-| --- | --- |
-| [TRINITY Roadmap](07-Learning-System/Roadmap.md) | Current learning roadmap and execution principles. |
-| [Second Brain User Guide](07-Learning-System/Second-Brain-User-Guide.md) | How to use and maintain this knowledge base. |
-| [Spaced Repetition](07-Learning-System/Spaced-Repetition.md) | Review and retention workflow. |
-| [Weekly Review](07-Learning-System/Weekly-Review.md) | Weekly reflection and planning. |
-| [AI Agent Contract](00-System/TRINITY-AI-Agent-Contract.md) | Rules for research, drafting, verification, and repository changes. |
-| [Free & Open Resource Catalog](05-Resources/RESOURCE-CATALOG.md) | Curated learning materials, practice platforms, and open-source tools. |
-| [Competency Dependency Graph](08-Roadmaps/COMPETENCY-DEPENDENCY-GRAPH.md) | Prerequisite map across the three tracks. |
+## 4. Prinsip utama
 
-## Repository principles
+1. **Kompetensi lebih penting daripada jumlah materi.** Ukur apa yang dapat dijelaskan dan dilakukan.
+2. **Pahami sebelum menghafal.** Gunakan analogi, contoh, visual, lalu istilah teknis.
+3. **Fondasi sebelum spesialisasi.** Jangan melompati prasyarat tanpa alasan.
+4. **Latihan harus menghasilkan bukti.** Simpan catatan, eksperimen, gambar, atau hasil kerja.
+5. **Keselamatan dan etika tidak bisa ditawar.** Praktik keamanan hanya pada sistem sendiri atau yang memiliki izin.
+6. **Ritme harus berkelanjutan.** Beban disesuaikan dengan kuliah, pekerjaan, kesehatan, dan energi.
+7. **Tidak ada utang belajar.** Sesi yang terlewat tidak perlu dibayar dengan begadang atau hukuman.
+8. **Pemilik tetap memegang kendali.** AI membantu berpikir dan mendokumentasikan, bukan mengambil alih keputusan.
 
-1. **Competence over completion.** Measure what I can explain and do.
-2. **Foundations before specialization.** Learn prerequisites before advanced topics.
-3. **Broad awareness, selective depth.** Map the cybersecurity landscape without pretending every branch must become a specialty.
-4. **Practice in safe environments.** Security testing only on systems I own or have explicit permission to assess.
-5. **Source integrity.** Distinguish verified facts, personal notes, assumptions, and unknowns.
-6. **Sustainable pace.** The plan adapts to available time, health, and changing priorities.
-7. **Preserve learning history.** Improve old notes rather than silently erasing useful work.
+## 5. Cara memakai repositori
 
-## Scope and project boundaries
+- Baca README pada folder sebelum menambahkan materi.
+- Gunakan satu topik atau satu modul pada satu waktu.
+- Catat sumber, tanggal pemeriksaan, dan status kepastian.
+- Pisahkan catatan belajar, eksperimen lab, riset, dan proyek.
+- Jangan masukkan kata sandi, token, data pribadi, atau detail proyek privat.
+- Jangan menganggap sumber gratis otomatis open-source.
+- Jangan mengklaim kemampuan sebelum ada bukti yang dapat ditinjau.
 
-This repository is the learning knowledge base. Substantial software projects keep their own source repositories and technical documentation. This repository may link to public learning artifacts, but it should not duplicate private project specifications, credentials, internal architecture, or sensitive operational details.
+## 6. Status
 
-The cybersecurity track includes defensive, offensive, engineering, governance, and research disciplines as areas to understand. Specialization is chosen later based on experience and interest.
+Repositori ini berkembang secara bertahap. Contoh dokumen bukan berarti materi sudah dipelajari atau kompetensi sudah dikuasai. Roadmap adalah peta fleksibel, bukan tenggat yang wajib dipenuhi.
 
-## Progress
-
-This is a living repository. Roadmaps and resources are reviewed as they are used. A listed resource is not an endorsement, and availability, terms, and licensing may change.
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=kyaguya&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0D1117" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kyaguya&layout=compact&hide_border=true&langs_count=8&theme=tokyonight&bg_color=0D1117" alt="Most used languages" />
-
-*One step at a time. Keep the evidence.*
-
-</div>
+*Pelan tetapi nyata. Pahami, buktikan, lalu lanjutkan.*
