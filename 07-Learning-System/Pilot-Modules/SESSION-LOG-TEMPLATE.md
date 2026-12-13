@@ -1,43 +1,43 @@
-# Pilot Session Log — Blank Template
+# Catatan Sesi Pilot — Templat Kosong
 
-Copy this file once per session. Keep private network details out of public commits.
+Salin berkas ini untuk setiap sesi. Jangan masukkan rincian jaringan pribadi ke commit publik.
 
-## Mission brief
+## Briefing misi
 
-- **Pilot/module:**
-- **Date:**
-- **Energy:** Green / Yellow / Red
-- **Today's one objective:**
-- **Five-minute starting action:**
+- **Modul:**
+- **Tanggal:**
+- **Energi:** Hijau / Kuning / Merah
+- **Satu tujuan hari ini:**
+- **Langkah awal lima menit:**
 
-## Execution record
+## Catatan pelaksanaan
 
-- **Resource or section used:**
-- **What I did:**
-- **What I observed:**
-- **What I can explain in my own words:**
-- **What remains confusing:**
-- **Evidence created (local filename or sanitized link):**
+- **Sumber atau bagian yang digunakan:**
+- **Apa yang dikerjakan:**
+- **Apa yang diamati:**
+- **Apa yang dapat dijelaskan dengan bahasa sendiri:**
+- **Apa yang masih membingungkan:**
+- **Bukti yang dibuat (nama berkas lokal atau tautan yang sudah disamarkan):**
 
-## Safety and privacy
+## Keselamatan dan privasi
 
-- [ ] I had permission for the activity.
-- [ ] I did not change router/network settings.
-- [ ] I did not scan systems or devices.
-- [ ] I removed passwords, addresses, IP/MAC identifiers, and personal details from anything intended for publication.
+- [ ] Saya memiliki izin untuk kegiatan ini.
+- [ ] Saya tidak mengubah pengaturan router/jaringan.
+- [ ] Saya tidak memindai sistem atau perangkat.
+- [ ] Saya menghapus kata sandi, alamat, identitas IP/MAC, dan data pribadi dari materi yang akan dipublikasikan.
 
-## SITREP
+## SITREP — laporan kondisi
 
-- **Status:** Complete / Partial / Blocked / Rest
-- **What is known:**
-- **What is unknown:**
-- **Blocker, if any:**
+- **Status:** Selesai / Sebagian / Terhambat / Istirahat
+- **Hal yang diketahui:**
+- **Hal yang belum diketahui:**
+- **Hambatan, jika ada:**
 
-## AAR — After-Action Review
+## AAR — evaluasi setelah kegiatan
 
-1. What worked?
-2. What was harder than expected?
-3. What will I change next session?
-4. What is the smallest next action?
+1. Apa yang berjalan baik?
+2. Apa yang lebih sulit dari perkiraan?
+3. Apa yang akan kuubah pada sesi berikutnya?
+4. Apa langkah terkecil selanjutnya?
 
-**Reminder:** A partial session is still evidence. A missed session creates no debt.
+**Pengingat:** Sesi sebagian tetap menjadi bukti. Sesi yang terlewat tidak menciptakan utang belajar.
