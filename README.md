@@ -8,14 +8,13 @@ Bahasa utama dokumentasi adalah **Bahasa Indonesia**. Istilah teknis bahasa Ingg
 
 ## 1. Ruang lingkup
 
-TRINITY menggabungkan tiga jalur belajar inti dan beberapa bidang rekayasa terapan:
-
 | Jalur | Cakupan | Bukti kemampuan |
 |---|---|---|
 | Keamanan Siber & TI | Dasar komputer, sistem operasi, jaringan, keamanan, infrastruktur | Lab aman, analisis, konfigurasi, laporan, dan demonstrasi |
-| Studi Umum | Matematika, logika, sains, statistik, bahasa, literasi riset | Penyelesaian soal, penjelasan, eksperimen, dan argumen |
-| Menggambar & Seni Visual | Observasi, garis, bentuk, perspektif, anatomi, ilustrasi | Sketsa bertanggal, studi, revisi, dan karya |\n| Bahasa & Komunikasi | Bahasa Indonesia, bahasa Inggris, bahasa lain, komunikasi teknis dan profesional | Tulisan, rekaman latihan pribadi, presentasi, dan percakapan |
-| Rekayasa Terapan | Perangkat lunak, AI, elektronika, mekanika, energi, integrasi sistem | Prototipe, simulasi, desain, pengujian, dan dokumentasi |
+| Studi Umum | Matematika, logika, sains, statistik, psikologi, bahasa, literasi riset | Penyelesaian soal, penjelasan, eksperimen, dan argumen |
+| Menggambar & Seni Visual | Observasi, garis, bentuk, perspektif, anatomi, ilustrasi | Sketsa bertanggal, studi, revisi, dan karya |
+| Bahasa & Komunikasi | Bahasa Indonesia, bahasa Inggris, bahasa lain, komunikasi teknis dan profesional | Tulisan, rekaman latihan pribadi, presentasi, dan percakapan |
+| Rekayasa Terapan | Perangkat lunak, AI, elektronika, mekanika, robotika, energi, integrasi sistem | Prototipe, simulasi, desain, pengujian, dan dokumentasi |
 
 Bidang rekayasa memperluas penerapan ilmu. TRINITY tetap menjadi sistem pengetahuan; proyek besar dan kode sumbernya disimpan di repositori proyek masing-masing.
 
@@ -41,7 +40,12 @@ Materi tidak dianggap selesai hanya karena video atau bacaan telah dituntaskan. 
 | [Sistem belajar](07-Learning-System/README.md) | Menggunakan kurikulum, catatan, pengulangan, dan evaluasi |
 | [Peta kompetensi](08-Roadmaps/README.md) | Memahami urutan kemampuan dan hubungan prasyarat |
 | [Modul percontohan](07-Learning-System/Pilot-Modules/README.md) | Melihat contoh satu siklus belajar dari awal sampai evaluasi |
-| [Bahasa dan komunikasi](13-Language-and-Communication/README.md) | Melatih bahasa dan komunikasi secara bertahap |\n| [Sistem operasi pribadi](15-Personal-Operating-System/README.md) | Mengelola arah hidup, misi, waktu, energi, sumber daya, karier, dan evaluasi |
+| [Studi Umum & Psikologi](12-General-Studies/README.md) | Fondasi sains, matematika, logika, dan psikologi |
+| [Kelistrikan & Elektronika](03-Electrical-and-Electronics/README.md) | Rangkaian, pengukuran, komponen, dan embedded systems |
+| [Mekanika & Mekatronika](04-Mechanical-and-Mechatronics/README.md) | Mekanika, CAD, mesin, kontrol, dan robotika |
+| [Bahasa dan komunikasi](13-Language-and-Communication/README.md) | Melatih bahasa dan komunikasi secara bertahap |
+| [Sistem operasi pribadi](15-Personal-Operating-System/README.md) | Mengelola arah hidup, misi, waktu, energi, sumber daya, karier, dan evaluasi |
+| [Visi & Misi KYAGUYA Engineering Lab](11-Research/KYAGUYA-ENGINEERING-LAB-VISION-AND-MISSION.md) | Memahami hubungan knowledge base dengan applied R&D |
 
 ## 4. Prinsip utama
 

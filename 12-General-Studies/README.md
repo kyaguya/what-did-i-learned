@@ -7,6 +7,7 @@ Folder ini membangun fondasi yang mendukung semua bidang teknik dan kehidupan se
 - `Logic-and-Reasoning/` — logika, himpunan, pembuktian, dan berpikir kritis.
 - `Physics/` — gerak, gaya, energi, listrik, gelombang, dan termodinamika.
 - `Chemistry/` — materi, reaksi, larutan, dan keselamatan dasar.
+- [Psychology](Psychology/README.md) — perilaku, kognisi, pembelajaran, memori, emosi, sosial, dan metode riset.
 - `English-and-Languages/` — membaca, mendengar, kosakata, dan komunikasi.
 - `Writing-and-Research/` — catatan, argumentasi, sitasi, dan literasi sumber.
 - `Civics-and-Humanities/` — masyarakat, etika, sejarah, dan konteks sosial.
