@@ -41,7 +41,7 @@ Materi tidak dianggap selesai hanya karena video atau bacaan telah dituntaskan. 
 | [Sistem belajar](07-Learning-System/README.md) | Menggunakan kurikulum, catatan, pengulangan, dan evaluasi |
 | [Peta kompetensi](08-Roadmaps/README.md) | Memahami urutan kemampuan dan hubungan prasyarat |
 | [Modul percontohan](07-Learning-System/Pilot-Modules/README.md) | Melihat contoh satu siklus belajar dari awal sampai evaluasi |
-| [Bahasa dan komunikasi](13-Language-and-Communication/README.md) | Melatih bahasa dan komunikasi secara bertahap |\n| [Sistem operasi pribadi](15-Personal-Operating-System/README.md) | Mengelola misi harian, kesehatan, kebugaran, keuangan, dan karier |
+| [Bahasa dan komunikasi](13-Language-and-Communication/README.md) | Melatih bahasa dan komunikasi secara bertahap |\n| [Sistem operasi pribadi](15-Personal-Operating-System/README.md) | Mengelola arah hidup, misi, waktu, energi, sumber daya, karier, dan evaluasi |
 
 ## 4. Prinsip utama
 
