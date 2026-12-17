@@ -18,6 +18,8 @@ Jangan menyamakan akses gratis dengan lisensi sumber terbuka.
 
 ### Ilmu komputer, pemrograman, dan sistem
 
+| [OSSU Computer Science](OSSU-AND-CS-LEARNING-PATH.md) | Jalur referensi mandiri CS: prerequisites, intro, core, advanced electives, final project | Kurikulum eksternal gratis; akses course dan assessment bisa berbeda |
+
 | Sumber | Fokus | Akses |
 | --- | --- | --- |
 | [CS50x](https://cs50.harvard.edu/x/) | Ilmu komputer, C, Python, SQL, algoritma, dasar web | Akses kursus gratis; opsi sertifikat mungkin berbayar |

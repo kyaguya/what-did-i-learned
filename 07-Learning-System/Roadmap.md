@@ -14,6 +14,8 @@
 
 Alokasi ini hanya titik awal. Sesuaikan dalam evaluasi mingguan berdasarkan energi, beban, dan kebutuhan proyek saat ini. Sesi yang terlewat tidak menciptakan utang belajar.
 
+Untuk mengubah peta bidang menjadi kurikulum yang dapat ditelusuri, gunakan [Arsitektur Kurikulum](CURRICULUM-ARCHITECTURE.md): prerequisites → intro → core/foundation → applied → elective specialization → capstone → maintenance. Ini pola adaptif, bukan urutan wajib bagi semua track. Lihat [perbandingan OSSU dan adaptasi TRINITY](../08-Roadmaps/OSSU-COMPARISON-AND-TRINITY-IMPROVEMENTS.md) sebelum mengadopsi struktur course degree-style.
+
 ## 2. Peta eksplorasi 24 bulan
 
 | Periode | Keamanan Siber dan TI | Studi Umum | Menggambar dan Seni Visual | Bukti |

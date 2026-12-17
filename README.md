@@ -39,6 +39,7 @@ Materi tidak dianggap selesai hanya karena video atau bacaan telah dituntaskan. 
 | [Katalog sumber belajar](05-Resources/README.md) | Memilih sumber gratis dan memahami status akses/lisensinya |
 | [Sistem belajar](07-Learning-System/README.md) | Menggunakan kurikulum, catatan, pengulangan, dan evaluasi |
 | [Peta kompetensi](08-Roadmaps/README.md) | Memahami urutan kemampuan dan hubungan prasyarat |
+| [Perbandingan OSSU dan adaptasi TRINITY](08-Roadmaps/OSSU-COMPARISON-AND-TRINITY-IMPROVEMENTS.md) | Memahami pola kurikulum CS yang terstruktur dan adaptasinya ke TRINITY |
 | [Modul percontohan](07-Learning-System/Pilot-Modules/README.md) | Melihat contoh satu siklus belajar dari awal sampai evaluasi |
 | [Studi Umum & Psikologi](12-General-Studies/README.md) | Fondasi sains, matematika, logika, dan psikologi |
 | [Kelistrikan & Elektronika](03-Electrical-and-Electronics/README.md) | Rangkaian, pengukuran, komponen, dan embedded systems |
